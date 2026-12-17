@@ -1,5 +1,11 @@
 # Änderungsprotokoll
 
+## 2026-12-17 – AGB: Vertragsschluss und Zahlung bei Anfrage (KI-unterstützt, Claude)
+
+- `agb.html`, Punkt 2: Seit der Kaufsperre nannte die AGB keinen Zeitpunkt des Vertragsschlusses mehr. Ergänzt: Auf eine Anfrage hin kommt der Vertrag mit der Bestätigung von Termin, Ort oder Format und Gesamtpreis per E-Mail zustande (Wortlaut wie vor dem 17.12.2026).
+- `agb.html`, Punkt 4: Für Verträge per E-Mail ist der bestätigte Gesamtpreis der Endpreis, ohne Umsatzsteuer (Kleinunternehmer, § 6 Abs. 1 Z 27 UStG), Zahlung per Rechnung binnen 14 Tagen (wie vor dem 17.12.2026). Der Satz zu Gumroad bleibt für bestehende Käufe.
+- Warum: Verbraucher müssen vor Vertragsschluss den Gesamtpreis einschließlich aller Steuern kennen (WKO, „Allgemeine Grundsätze der Preisauszeichnung“, https://www.wko.at/oe/wettbewerbsrecht/allgemeine-grundsaetze-preisauszeichnung). Verträge, die nur per E-Mail geschlossen werden, fallen nicht unter die Rücktrittsfunktion nach § 13a FAGG (WKO, https://www.wko.at/internetrecht/e-commerce-widerrufsbutton-webshop); die Widerrufsbelehrung gilt unverändert.
+
 ## 2026-12-17 – Prioritäre Schutzmaßnahmen (KI-unterstützt, ChatGPT)
 
 - Kaufverlinkung auf der Website standardmäßig gesperrt (`data/site.json`, `checkout.enabled`); unverbindliche Anfrage und bestehende Terminabwicklung bleiben möglich. Der externe Shop wird dadurch nicht gesperrt.
