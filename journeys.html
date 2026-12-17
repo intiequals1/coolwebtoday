@@ -145,16 +145,8 @@
     var own = {}; (wd.eigene || []).forEach(function (w) { own[w.id] = w; });
     if (jd.grundsatz) document.getElementById("grundsatz").textContent = jd.grundsatz;
     if (jd.ermaessigung) document.getElementById("ermaessigung").textContent = jd.ermaessigung;
-    var enabled = false;
-    if (jd.preishinweis) document.getElementById("preishinweis").textContent = enabled ? jd.preishinweis : "Die angezeigten Mindestpreise dienen der Orientierung. Ein verbindlicher Gesamtpreis wird vor einem späteren Vertragsabschluss mitgeteilt.";
-    document.getElementById("buchung").textContent = enabled ? (jd.buchung || "") : "Mit „Kauf anfragen“ öffnest du eine vorbereitete E-Mail zur gewählten Journey. Du kannst sie prüfen, ergänzen und selbst absenden. Die Anfrage ist unverbindlich; du erhältst ein individuelles Angebot.";
-    if (enabled && jd.ablauf && jd.ablauf.length) {
-      document.getElementById("ablauf").innerHTML = jd.ablauf.map(function (s) {
-        var i = s.indexOf(": ");
-        return i > 0 ? '<li><strong>' + esc(s.slice(0, i)) + ':</strong> ' + esc(s.slice(i + 2)) + '</li>' : '<li>' + esc(s) + '</li>';
-      }).join("");
-      document.getElementById("ablauf-box").hidden = false;
-    }
+    document.getElementById("preishinweis").textContent = "Die angezeigten Mindestpreise dienen der Orientierung. Ein verbindlicher Gesamtpreis wird im individuellen Angebot mitgeteilt.";
+    document.getElementById("buchung").textContent = "Mit „Kauf anfragen“ öffnest du eine vorbereitete E-Mail zur gewählten Journey. Du kannst sie prüfen, ergänzen und selbst absenden. Die Anfrage ist unverbindlich; du erhältst ein individuelles Angebot.";
 
     document.getElementById("journeys").innerHTML = jd.journeys.map(function (j) {
       var stations = (j.stationen || []).map(function (s, i) {
@@ -166,9 +158,7 @@
           '</li>';
       }).join("");
       var price = j.preis ? esc(j.preis) : "Preis folgt";
-      var badge = (!site || !site.checkout || site.checkout.enabled !== true) ? '<span class="badge">Unverbindliche Anfrage</span>' : j.status === "entwurf" ? '<span class="badge">In Vorbereitung</span>'
-        : j.status === "anfrage" ? '<span class="badge">Termin nach Vereinbarung</span>'
-        : j.status === "kaufbar" ? '<span class="badge">Direkt buchbar</span>' : '';
+      var badge = '<span class="badge">Unverbindliche Anfrage</span>';
       return '<article class="journey" id="journey-' + esc(j.id) + '">' +
         '<div class="journey-head"><h3>' + esc(j.titel) + '</h3>' + badge + '</div>' +
         '<dl class="journey-meta">' +
