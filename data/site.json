@@ -11,5 +11,9 @@
     "url": "",
     "ab": "",
     "bis": ""
+  },
+  "checkout": {
+    "enabled": false,
+    "reason": "Prüfung der Plattformbedingungen, Vertragsrollen und Rücktrittsfunktion (§ 13a FAGG)"
   }
 }
