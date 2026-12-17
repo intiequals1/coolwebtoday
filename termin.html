@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="de" data-root="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Termin wählen · CoolWebToday</title>
+<link rel="canonical" href="https://www.coolwebtoday.org/termin.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Termin wählen · CoolWebToday">
+<meta property="og:description" content="Termin für eine gekaufte Journey wählen: aktuelle Termine auf TERMINO oder eigener Vorschlag.">
+<meta property="og:url" content="https://www.coolwebtoday.org/termin.html">
+<meta property="og:site_name" content="CoolWebToday">
+<meta property="og:locale" content="de_AT">
+<meta property="og:image" content="https://www.coolwebtoday.org/assets/og-coolwebtoday-v2.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CoolWebToday – Digitale Werkzeuge ausprobieren. Ohne Druck, ohne Bewertung.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Termin für eine gekaufte Journey wählen: aktuelle Termine auf TERMINO oder eigener Vorschlag.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 30 30" aria-hidden="true" focusable="false"><rect class="bm-board" x="1" y="1" width="28" height="28" rx="5"/><g class="bm-holes"><circle cx="8" cy="8" r="2"/><circle cx="15" cy="8" r="2"/><circle cx="22" cy="8" r="2"/><circle cx="8" cy="15" r="2"/><circle cx="22" cy="15" r="2"/><circle cx="8" cy="22" r="2"/><circle cx="15" cy="22" r="2"/><circle cx="22" cy="22" r="2"/></g><circle class="bm-peg" cx="15" cy="15" r="3.4"/></svg>
+      CoolWebToday
+    </a>
+    <nav aria-label="Hauptnavigation">
+      <ul class="nav">
+        <li><a href="werkstatt.html">Toolwerkstatt</a></li>
+        <li><a href="journeys.html">Journeys</a></li>
+        <li><a href="index.html#vorhaben">Das Vorhaben</a></li>
+        <li><a class="ext" href="https://www.digitalpath.at/#labor" rel="noopener" target="_blank">digitalpath</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<aside class="site-notice" aria-label="Hinweis zum Entwicklungsstand"><p><strong>Diese Website ist noch im Aufbau.</strong> Inhalte und Funktionen werden laufend ergänzt und verbessert.</p></aside>
+
+<main id="inhalt">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <p class="eyebrow">Termin</p>
+        <h1>Termin für deine Journey wählen</h1>
+        <p class="lead">Termine gebe ich jeweils eine Woche im Voraus frei: immer sonntags für die übernächste Woche. Du wählst einen freien Termin auf TERMINO oder schickst mir einen eigenen Vorschlag.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="termine-titel">
+    <div class="wrap">
+      <div class="prose">
+        <h2 id="termine-titel">Freie Termine</h2>
+        <div id="termine"><p class="muted">Termine werden geladen …</p></div>
+        <p class="muted">TERMINO (termino.gv.at) ist eine Terminplattform des Bundesministeriums für Finanzen. Für die Buchung gibst du dort Namen und E-Mail-Adresse an; es gilt die <a class="ext" href="https://www.termino.gv.at/meet/en/privacy-policy" rel="noopener" target="_blank">Datenschutzerklärung von TERMINO</a>. Bitte gib bei der Buchung an, welche Journey du gekauft hast.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="journey-titel">
+    <div class="wrap">
+      <div class="prose">
+        <h2 id="journey-titel">Deine Journey</h2>
+        <div class="field">
+          <label for="journey-wahl">Gekaufte Journey</label>
+          <select id="journey-wahl"></select>
+        </div>
+        <div id="journey-info"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="vorschlag-titel">
+    <div class="wrap">
+      <div class="prose">
+        <h2 id="vorschlag-titel">Kein Termin passt? Schick mir einen Vorschlag</h2>
+        <p>Dein E-Mail-Programm öffnet sich mit einer fertigen Nachricht an mich, mit Journey und Stationen. Du musst nur noch senden. Diese Seite selbst sendet nichts.</p>
+        <form id="vorschlag" novalidate>
+          <div class="field">
+            <label for="wunsch">Wunschtermine</label>
+            <textarea id="wunsch" aria-describedby="wunsch-help" rows="3"></textarea>
+            <p class="help" id="wunsch-help">Zwei oder drei Möglichkeiten, z. B. „Di 12. Jänner, 17–19 Uhr“.</p>
+          </div>
+          <div class="field">
+            <label for="personen">Wie viele Personen kommen?</label>
+            <input id="personen" type="number" min="1" max="10" value="1">
+          </div>
+          <div class="field">
+            <label for="vorhaben">Worum geht es? (freiwillig)</label>
+            <textarea id="vorhaben" rows="4"></textarea>
+          </div>
+          <div class="field" id="steckbrief-feld" hidden>
+            <label><input id="steckbrief-mit" type="checkbox" checked> Meinen Ideen-Steckbrief aus diesem Browser anhängen</label>
+            <p class="help">Der Steckbrief liegt nur in deinem Browser. Er kommt nur in die E-Mail, wenn du sie sendest.</p>
+          </div>
+          <div class="btn-row">
+            <button class="btn" type="submit">E-Mail-Programm öffnen</button>
+          </div>
+          <p class="muted" id="vorschlag-status" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <p><strong>CoolWebToday</strong> ist ein Vorhaben von Claudiu Dangulea, Wien.</p>
+      <p class="orte">Drei Orte: <a href="https://www.dangulea.at" rel="noopener" target="_blank">dangulea.at</a> <span>Person</span> · <a href="https://www.digitalpath.at" rel="noopener" target="_blank">digitalpath.at</a> <span>Projektlabor</span> · <strong>coolwebtoday.org</strong> <span>Werkstatt</span></p>
+      <p class="unterstuetzen">Die Werkstatt ist kostenlos. Unterstützen kannst du sie freiwillig über <a class="ext" href="https://ko-fi.com/danguleaclaudiu" rel="noopener" target="_blank">Ko-fi</a>.</p>
+      <small>Diese Seite entstand mit KI-Unterstützung. Sie setzt keine Cookies, kein Tracking und lädt keine externen Dienste.</small>
+    </div>
+    <div>
+      <ul class="foot-links">
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+        <li><a href="agb.html">AGB</a></li>
+        <li><a href="widerruf.html">Widerrufsrecht</a></li>
+      </ul>
+      <small>Stand: <span data-stand>16. November 2026</span></small>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script>
+(function () {
+  "use strict";
+  var esc = CWT.esc;
+  var $ = function (id) { return document.getElementById(id); };
+  var journeys = [], site = {};
+
+  function heute() {
+    var d = new Date();
+    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  }
+
+  function termine() {
+    var t = site.termino || {};
+    var aktiv = t.url && (!t.bis || t.bis >= heute());
+    if (aktiv) {
+      var zeit = (t.ab && t.bis) ? CWT.formatDate(t.ab) + " bis " + CWT.formatDate(t.bis) : "";
+      $("termine").innerHTML = (zeit ? "<p>Freigegeben: <strong>" + esc(zeit) + "</strong></p>" : "") +
+        '<p><a class="btn" href="' + esc(t.url) + '" rel="noopener" target="_blank">Termin auf TERMINO wählen ↗</a></p>';
+    } else {
+      $("termine").innerHTML = "<p>Gerade sind keine Termine freigegeben. Die nächsten gebe ich am Sonntag frei. Du kannst mir unten einen Vorschlag schicken.</p>";
+    }
+  }
+
+  function gewaehlt() {
+    var id = $("journey-wahl").value;
+    return journeys.filter(function (j) { return j.id === id; })[0] || null;
+  }
+
+  function info() {
+    var j = gewaehlt();
+    if (!j) { $("journey-info").innerHTML = ""; return; }
+    var st = (j.stationen || []).map(function (s, i) {
+      return '<li class="station"><span class="station-dot" aria-hidden="true">' + (i + 1) + '</span><b>' + esc(s.titel) + '</b><p>' + esc(s.text) + '</p><div></div></li>';
+    }).join("");
+    $("journey-info").innerHTML = '<p>' + esc(j.dauer) + ' · ' + esc(j.format) + '</p>' +
+      '<p><strong>Danach:</strong> ' + esc(j.danach) + '</p>' +
+      '<ol class="stations">' + st + '</ol>';
+  }
+
+  function steckbrief() {
+    var d = CWT.store.get("cwt.steckbrief.v1", null);
+    if (!d || d.beispiel) return "";
+    var a = String(d.annahmen || "").split("\n").map(function (s) { return s.trim(); }).filter(Boolean);
+    return [
+      "Ideen-Steckbrief: " + (String(d.titel || "").trim() || "ohne Titel"),
+      "Ausgangsfrage: " + (String(d.frage || "").trim() || "–"),
+      "Für wen: " + (String(d.wer || "").trim() || "–"),
+      "Annahmen: " + (a.length ? a.join("; ") : "–"),
+      "Erster Schritt: " + (String(d.schritt || "").trim() || "–"),
+      "Was offen bleibt: " + (String(d.offen || "").trim() || "–")
+    ].join("\n");
+  }
+
+  $("vorschlag").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var j = gewaehlt();
+    var email = site.terminEmail || (site.kontakt && site.kontakt.email);
+    if (!email) { $("vorschlag-status").textContent = "Die Kontaktadresse fehlt noch. Bitte später erneut versuchen."; return; }
+    var titel = j ? j.titel : "Journey";
+    var lines = ["Hallo Claudiu,", "", "ich habe die Journey „" + titel + "“ gekauft und schlage einen Termin vor.", ""];
+    lines.push("Wunschtermine:", $("wunsch").value.trim() || "–", "");
+    lines.push("Personen: " + ($("personen").value || "1"), "");
+    if ($("vorhaben").value.trim()) lines.push("Worum es geht:", $("vorhaben").value.trim(), "");
+    if (j) {
+      lines.push("Journey: " + j.titel + " (" + j.dauer + ")");
+      lines.push("Stationen:");
+      (j.stationen || []).forEach(function (s, i) { lines.push((i + 1) + ". " + s.titel); });
+      lines.push("");
+    }
+    if (!$("steckbrief-feld").hidden && $("steckbrief-mit").checked) { lines.push(steckbrief(), ""); }
+    lines.push("Viele Grüße");
+    window.location.href = "mailto:" + email + "?subject=" + encodeURIComponent("Terminvorschlag: " + titel) + "&body=" + encodeURIComponent(lines.join("\n"));
+    $("vorschlag-status").textContent = "Dein E-Mail-Programm sollte sich jetzt öffnen. Falls nicht, schreib an " + email + ".";
+  });
+
+  Promise.all([CWT.loadJSON("data/journeys.json"), CWT.site]).then(function (r) {
+    journeys = r[0].journeys || []; site = r[1] || {};
+    var param = new URLSearchParams(location.search).get("journey");
+    $("journey-wahl").innerHTML = journeys.map(function (j) {
+      return '<option value="' + esc(j.id) + '"' + (j.id === param ? " selected" : "") + '>' + esc(j.titel) + '</option>';
+    }).join("");
+    $("journey-wahl").addEventListener("change", info);
+    $("steckbrief-feld").hidden = !steckbrief();
+    termine(); info();
+  }).catch(function () {
+    $("termine").innerHTML = "<p>Die Termine konnten nicht geladen werden. Bitte die Seite neu laden.</p>";
+  });
+})();
+</script>
+</body>
+</html>

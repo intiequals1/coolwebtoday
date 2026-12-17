@@ -1,5 +1,20 @@
 # Änderungsprotokoll
 
+## 2026-12-17 – Direkt kaufen, Termin über TERMINO, Terminseite
+
+### Was geändert wurde
+
+- `journeys.html`, `data/journeys.json`: Jede Journey hat den Button „Auf Gumroad kaufen“ (Feld `gumroad`) und das Schild „Direkt buchbar“ (Status `kaufbar`). Über der Liste steht „So läuft es ab“ in drei Schritten (Feld `ablauf`): kaufen und im Checkout freiwillig Wunschtermine und Vorhaben eintragen; Termin auf TERMINO wählen, freigegeben jeweils eine Woche im Voraus; Bestätigung per E-Mail. Das Feld `buchung` (Anfrage per E-Mail vor dem Kauf) entfällt.
+- `termin.html` (neu, `noindex`): Ziel des Links nach dem Kauf. Zeigt den aktuellen TERMINO-Link aus `data/site.json`, die gekaufte Journey mit ihren Stationen und ein Formular „Kein Termin passt?“. Das Formular öffnet eine fertige E-Mail an `terminEmail` mit Journey, Stationen, Wunschterminen, Personenzahl, Vorhaben und auf Wunsch dem Ideen-Steckbrief aus dem Browser. Die Seite selbst sendet nichts und lädt keine externen Dienste.
+- `data/site.json`: neue Felder `terminEmail` und `termino` (`url`, `ab`, `bis`).
+- `agb.html`, Punkt 2 und 4: Der Vertrag kommt mit dem Kauf im Gumroad-Checkout zustande; Termin danach über TERMINO oder per Vorschlag, Bestätigung per E-Mail.
+- `README.md`: Felder `status`, `gumroad`, `ablauf` und Abschnitt „Termine freigeben“.
+
+### Warum
+
+- Der Betreiber hat festgelegt: Journeys werden direkt auf Gumroad gekauft, Termine stellt er jeweils eine Woche im Voraus auf TERMINO bereit, und das soll vor dem Kauf so einfach wie möglich erkennbar sein.
+- TERMINO rät, Buchungslisten mit Buchungen nicht nachträglich zu bearbeiten. Deshalb gibt es jede Woche eine neue Liste mit neuem Link; `termin.html` bleibt als fester Link in Gumroad gleich.
+
 ## 2026-12-17 – Journey-Preise an digitalpath.at und aladen.at angeglichen
 
 ### Was geändert wurde

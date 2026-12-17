@@ -58,7 +58,11 @@
         <div class="notice">
           <p id="grundsatz">Jede Station ist ein Angebot. Du kannst Stationen überspringen, die Reihenfolge ändern, zu freiem Ausprobieren wechseln oder aufhören. Es gibt keine Prüfung und keine Bewertung.</p>
         </div>
-        <p class="muted"><span id="buchung">Termine nach Vereinbarung.</span> <span id="preishinweis"></span> <span id="ermaessigung"></span> Es gelten die <a href="agb.html">AGB</a> und das <a href="widerruf.html">Widerrufsrecht</a>.</p>
+        <div class="prose" id="ablauf-box" hidden>
+          <h3>So läuft es ab</h3>
+          <ol id="ablauf"></ol>
+        </div>
+        <p class="muted"><span id="buchung"></span> <span id="preishinweis"></span> <span id="ermaessigung"></span> Es gelten die <a href="agb.html">AGB</a> und das <a href="widerruf.html">Widerrufsrecht</a>.</p>
       </div>
       <div class="journeys" id="journeys">
         <p class="muted">Journeys werden geladen …</p>
@@ -110,6 +114,9 @@
   }
 
   function interest(j, site) {
+    if (j.gumroad) {
+      return '<a class="btn small" href="' + esc(j.gumroad) + '" rel="noopener" target="_blank">Auf Gumroad kaufen</a>';
+    }
     var email = site && site.kontakt && site.kontakt.email;
     if (email) {
       var subject = encodeURIComponent("Anfrage Journey: " + j.titel);
@@ -132,6 +139,13 @@
     if (jd.ermaessigung) document.getElementById("ermaessigung").textContent = jd.ermaessigung;
     if (jd.preishinweis) document.getElementById("preishinweis").textContent = jd.preishinweis;
     if (jd.buchung) document.getElementById("buchung").textContent = jd.buchung;
+    if (jd.ablauf && jd.ablauf.length) {
+      document.getElementById("ablauf").innerHTML = jd.ablauf.map(function (s) {
+        var i = s.indexOf(": ");
+        return i > 0 ? '<li><strong>' + esc(s.slice(0, i)) + ':</strong> ' + esc(s.slice(i + 2)) + '</li>' : '<li>' + esc(s) + '</li>';
+      }).join("");
+      document.getElementById("ablauf-box").hidden = false;
+    }
 
     document.getElementById("journeys").innerHTML = jd.journeys.map(function (j) {
       var stations = (j.stationen || []).map(function (s, i) {
@@ -144,7 +158,8 @@
       }).join("");
       var price = j.preis ? esc(j.preis) : "Preis folgt";
       var badge = j.status === "entwurf" ? '<span class="badge">In Vorbereitung</span>'
-        : j.status === "anfrage" ? '<span class="badge">Termin nach Vereinbarung</span>' : '';
+        : j.status === "anfrage" ? '<span class="badge">Termin nach Vereinbarung</span>'
+        : j.status === "kaufbar" ? '<span class="badge">Direkt buchbar</span>' : '';
       return '<article class="journey" id="journey-' + esc(j.id) + '">' +
         '<div class="journey-head"><h3>' + esc(j.titel) + '</h3>' + badge + '</div>' +
         '<dl class="journey-meta">' +

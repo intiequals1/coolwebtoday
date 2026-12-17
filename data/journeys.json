@@ -15,8 +15,9 @@
       },
       "dauer": "ca. 2 Stunden",
       "format": "Einzeln oder in einer Kleingruppe, begleitet",
-      "status": "anfrage",
+      "status": "kaufbar",
       "preis": "105 € Mindestpreis pro Person",
+      "gumroad": "https://www.aladen.at/l/idee-klaeren",
       "stationen": [
         {
           "titel": "Die Idee in eigenen Worten aufschreiben",
@@ -53,8 +54,9 @@
       "danach": "Du kannst einen klaren Auftrag formulieren, ein lokales und ein Online-Werkzeug vergleichen und Ergebnisse selbst prüfen.",
       "dauer": "ca. 3 Stunden",
       "format": "Einzeln oder in einer Kleingruppe, begleitet",
-      "status": "anfrage",
+      "status": "kaufbar",
       "preis": "155 € Mindestpreis pro Person",
+      "gumroad": "https://www.aladen.at/l/mit-ki-arbeiten",
       "stationen": [
         {
           "titel": "Einen Auftrag formulieren",
@@ -92,8 +94,9 @@
       "danach": "Ein kleiner Ablauf läuft automatisch, und du weißt, wo seine Grenzen liegen.",
       "dauer": "ca. 3 Stunden",
       "format": "Einzeln oder in einer Kleingruppe, begleitet",
-      "status": "anfrage",
+      "status": "kaufbar",
       "preis": "155 € Mindestpreis pro Person",
+      "gumroad": "https://www.aladen.at/l/ablauf-automatisieren",
       "stationen": [
         {
           "titel": "Den Ablauf aufzeichnen",
@@ -135,8 +138,9 @@
       "danach": "Du hast eine Frage an deine Daten beantwortet und das Ergebnis in einem Diagramm gezeigt.",
       "dauer": "ca. 2,5 Stunden",
       "format": "Einzeln oder in einer Kleingruppe, begleitet",
-      "status": "anfrage",
+      "status": "kaufbar",
       "preis": "130 € Mindestpreis pro Person",
+      "gumroad": "https://www.aladen.at/l/daten-verstehen",
       "stationen": [
         {
           "titel": "Die Frage schärfen",
@@ -175,8 +179,9 @@
       "danach": "Deine Notizen und Quellen liegen an einem Ort, und du kannst sie mit anderen teilen.",
       "dauer": "ca. 2 Stunden",
       "format": "Einzeln oder in einer Kleingruppe, begleitet",
-      "status": "anfrage",
+      "status": "kaufbar",
       "preis": "105 € Mindestpreis pro Person",
+      "gumroad": "https://www.aladen.at/l/wissen-ordnen",
       "stationen": [
         {
           "titel": "Sammeln",
@@ -209,8 +214,9 @@
       "danach": "Du hast einen klickbaren Entwurf, den zwei Menschen ausprobiert haben, und weißt, was du ändern willst.",
       "dauer": "ca. 4 Stunden, auf zwei Termine verteilt",
       "format": "Einzeln oder in einer Kleingruppe, begleitet",
-      "status": "anfrage",
+      "status": "kaufbar",
       "preis": "205 € Mindestpreis pro Person",
+      "gumroad": "https://www.aladen.at/l/prototyp-bauen",
       "stationen": [
         {
           "titel": "Skizzieren",
@@ -250,8 +256,9 @@
       "danach": "Du hast deinen Ablauf beschrieben, pro Schritt selbst entschieden, was Technik übernimmt, und eine passende Darstellung ausprobiert.",
       "dauer": "ca. 3 Stunden",
       "format": "Einzeln oder in einer Kleingruppe, begleitet",
-      "status": "anfrage",
+      "status": "kaufbar",
       "preis": "155 € Mindestpreis pro Person",
+      "gumroad": "https://www.aladen.at/l/arbeit-mitgestalten",
       "hintergrund": {
         "text": "Entstanden aus dem Vorhaben PROTEIN HUB 24 im Projektlabor digitalpath",
         "url": "https://www.digitalpath.at/#protein-hub-24"
@@ -298,5 +305,9 @@
     }
   ],
   "preishinweis": "Die Preise sind Mindestpreise pro Person; eine freiwillige höhere Zahlung ist möglich. Als Kleinunternehmer wird keine Umsatzsteuer ausgewiesen.",
-  "buchung": "Termine nach Vereinbarung. Du fragst per E-Mail an; mit der Bestätigung von Termin und Preis kommt der Vertrag zustande. Danach erhältst du den Gumroad-Kaufbutton; Kauf und Zahlung erfolgen im Gumroad-Checkout."
+  "ablauf": [
+    "Kaufen: Du kaufst die Journey auf Gumroad. Im Checkout kannst du Wunschtermine und dein Vorhaben kurz eintragen, beides freiwillig.",
+    "Termin wählen: Termine gebe ich jeweils eine Woche im Voraus auf TERMINO (termino.gv.at) frei. Den Link bekommst du nach dem Kauf. Passt keiner, schickst du mir einen Vorschlag.",
+    "Bestätigung: Ich bestätige deinen Termin per E-Mail."
+  ]
 }

@@ -5,5 +5,11 @@
     "email": "claudiu@dangulea.at",
     "hinweis": "Die Kontaktadresse wird in Kürze ergänzt."
   },
-  "digitalpath": "https://www.digitalpath.at/#labor"
+  "digitalpath": "https://www.digitalpath.at/#labor",
+  "terminEmail": "claudiu.dangulea@gmail.com",
+  "termino": {
+    "url": "",
+    "ab": "",
+    "bis": ""
+  }
 }

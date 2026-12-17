@@ -52,10 +52,24 @@ Beim Prüfen eines bestehenden Eintrags `erfasst` aktualisieren und oben `stand`
 
 ### Journey ergänzen oder ändern (`data/journeys.json`)
 
-- `status`: `"entwurf"` zeigt „In Vorbereitung“, `"anfrage"` zeigt „Termin nach Vereinbarung“; jeder andere Wert blendet das Schild aus.
+- `status`: `"entwurf"` zeigt „In Vorbereitung“, `"anfrage"` zeigt „Termin nach Vereinbarung“, `"kaufbar"` zeigt „Direkt buchbar“; jeder andere Wert blendet das Schild aus.
+- `gumroad`: Produktseite im Gumroad-Shop (aladen.at). Ist sie gesetzt, zeigt die Karte „Auf Gumroad kaufen“ statt „Journey anfragen“.
 - `preis`: `null` zeigt „Preis folgt“, sonst den Text, z. B. `"105 € Mindestpreis pro Person"`. Die Preise gleichen denen auf digitalpath.at und aladen.at (Gumroad); bei Änderungen alle drei Orte anpassen.
 - `hinweis` (optional): `text`, dazu optional `url` und `linktext`; erscheint als Zusatzzeile unter „Dauer und Format“.
+- `ablauf`: Liste der Schritte „So läuft es ab“ oberhalb der Journeys; Text vor dem ersten „: “ wird fett.
 - `preishinweis`, `buchung`, `ermaessigung`: Hinweise oberhalb der Liste.
+
+### Termine freigeben (`data/site.json`, Seite `termin.html`)
+
+Nach dem Kauf führt Gumroad auf `termin.html?journey=<id>`. Die Seite zeigt den aktuellen TERMINO-Link und ein Formular für einen eigenen Terminvorschlag (öffnet eine E-Mail an `terminEmail`).
+
+Jeden Sonntag auf termino.gv.at eine neue Buchungsliste für die übernächste Woche anlegen und hier eintragen:
+
+```json
+"termino": { "url": "https://www.termino.gv.at/meet/…", "ab": "2027-01-04", "bis": "2027-01-10" }
+```
+
+Ist `url` leer oder `bis` vorbei, zeigt die Seite „Die nächsten Termine gebe ich am Sonntag frei“. Eine neue Liste statt einer erweiterten, weil TERMINO rät, Buchungslisten mit Buchungen nicht nachträglich zu bearbeiten.
 - `stationen[].werkzeuge`: IDs aus `werkzeuge` oder `eigene` (`steckbrief`, `logbuch`, `ki-auftrag`).
 
 ### Kontakt eintragen (`data/site.json`)
