@@ -1,5 +1,10 @@
 # Änderungsprotokoll
 
+## 2026-12-17 – Produktbezogene Kaufanfragen per E-Mail (ChatGPT)
+
+- Alle sieben Journey-Karten öffnen mit „Kauf anfragen“ einen vorbereiteten, unverbindlichen E-Mail-Entwurf. Empfänger aus `data/site.json`, Titel, ID, Preis und Dauer aus `data/journeys.json`. Ergänzbar: Zeitraum, Format, Personenzahl, Name. Kein automatischer Versand, keine Übernahme lokaler Werkzeugdaten.
+- Anfrage, individuelles Angebot und ausdrückliche Annahme getrennt; AGB entsprechend angepasst. Keine Direktkauf-Freigabe, kein neuer Dienst. Historische Gumroad-Daten bleiben erhalten.
+
 ## 2026-12-17 – AGB: Vertragsschluss und Zahlung bei Anfrage (KI-unterstützt, Claude)
 
 - `agb.html`, Punkt 2: Seit der Kaufsperre nannte die AGB keinen Zeitpunkt des Vertragsschlusses mehr. Ergänzt: Auf eine Anfrage hin kommt der Vertrag mit der Bestätigung von Termin, Ort oder Format und Gesamtpreis per E-Mail zustande (Wortlaut wie vor dem 17.12.2026).
