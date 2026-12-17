@@ -307,8 +307,8 @@
   "preishinweis": "Die Preise sind Mindestpreise pro Person; eine freiwillige höhere Zahlung ist möglich. Als Kleinunternehmer wird keine Umsatzsteuer ausgewiesen.",
   "ablauf": [
     "Kauf anfragen: Der Button öffnet eine vorbereitete E-Mail an mich. Die Anfrage ist unverbindlich.",
-    "Angebot: Du bekommst per E-Mail ein Angebot mit Leistung, Termin, Gesamtpreis und allen Vertragsinformationen.",
-    "Annahme: Antwortest du mit „Ich nehme das Angebot an“, ist der Vertrag geschlossen. Ich bestätige ihn per E-Mail, mit AGB und Widerrufsbelehrung.",
+    "Angebot: Du bekommst per E-Mail ein Angebot mit Leistung, Termin, Gesamtpreis und allen Vertragsinformationen, dazu meine AGB als PDF.",
+    "Annahme: Antwortest du mit „Ich nehme das Angebot an und stimme deinen AGB zu“, ist der Vertrag geschlossen. Ich bestätige ihn per E-Mail, wieder mit den AGB und der Widerrufsbelehrung als PDF.",
     "Termin: aus den freien Terminen, die ich jeweils eine Woche im Voraus auf TERMINO (termino.gv.at) freigebe, oder wie im Angebot vereinbart.",
     "Rechnung: nach der Bestätigung, zahlbar innerhalb von 14 Tagen. Als Kleinunternehmer verrechne ich keine Umsatzsteuer."
   ]
