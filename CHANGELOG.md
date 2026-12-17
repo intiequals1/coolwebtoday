@@ -1,5 +1,12 @@
 # Änderungsprotokoll
 
+## 2026-12-17 – Prioritäre Schutzmaßnahmen (KI-unterstützt, ChatGPT)
+
+- Kaufverlinkung auf der Website standardmäßig gesperrt (`data/site.json`, `checkout.enabled`); unverbindliche Anfrage und bestehende Terminabwicklung bleiben möglich. Der externe Shop wird dadurch nicht gesperrt.
+- Pauschalen Haftungsausschluss durch gesetzliche Haftungs- und Gewährleistungsbestimmungen ersetzt. Datenschutz um externe Kauf-/Terminwege sowie freiwillige Weitergabe ergänzt. Kein Anspruch auf Nutzungsrechte an lokalen Eingaben.
+- Bestätigungsdialog und dessen Speicherzugriff entfernt; Datenschutzlink bleibt dauerhaft im Footer. Steckbrief im Terminformular nicht mehr vorausgewählt.
+- Vor erneuter Kauf-Freigabe: Gumroad-Leistungsformat, Vertragsrolle, Steuer/Endpreis, Datenschutz und § 13a FAGG nachweisen; keine behauptete Rechtskonformität. Quellen: https://ris.bka.gv.at/Dokumente/Bundesnormen/NOR40279256/NOR40279256.html · https://gumroad.com/terms · https://gumroad.com/help/article/70-can-i-sell-services · https://dsb.gv.at/faqs/datenschutz-cookies · https://www.termino.gv.at/meet/de/privatsphaere (Abruf 2026-12-17). Browser- und Checkout-End-to-End-Test ausstehend.
+
 ## 2026-12-17 – Direkt kaufen, Termin über TERMINO, Terminseite
 
 ### Was geändert wurde
