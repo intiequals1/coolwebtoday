@@ -114,13 +114,13 @@
   }
 
   function interest(j, site) {
-    if (j.gumroad) {
+    if (site && site.checkout && site.checkout.enabled === true && j.status === "kaufbar" && j.gumroad) {
       return '<a class="btn small" href="' + esc(j.gumroad) + '" rel="noopener" target="_blank">Auf Gumroad kaufen</a>';
     }
     var email = site && site.kontakt && site.kontakt.email;
     if (email) {
       var subject = encodeURIComponent("Anfrage Journey: " + j.titel);
-      var body = encodeURIComponent("Hallo,\n\nich interessiere mich für die Journey „" + j.titel + "“.\n\nEinzeln oder in einer Kleingruppe (wie viele Personen?):\nWunschtermine:\nMeine Idee in zwei Sätzen:\n\nViele Grüße\n");
+      var body = encodeURIComponent("Hallo,\n\nich interessiere mich für die Journey „" + j.titel + "“.\n\nEinzeln oder in einer Kleingruppe (wie viele Personen?):\nWunschtermine:\nMeine Idee in zwei Sätzen (freiwillig, ohne vertrauliche Angaben):\n\nViele Grüße\n");
       return '<a class="btn small" href="mailto:' + esc(email) + '?subject=' + subject + '&amp;body=' + body + '">Journey anfragen</a>';
     }
     var hint = (site && site.kontakt && site.kontakt.hinweis) || "Kontaktadresse folgt.";
@@ -137,9 +137,10 @@
     var own = {}; (wd.eigene || []).forEach(function (w) { own[w.id] = w; });
     if (jd.grundsatz) document.getElementById("grundsatz").textContent = jd.grundsatz;
     if (jd.ermaessigung) document.getElementById("ermaessigung").textContent = jd.ermaessigung;
-    if (jd.preishinweis) document.getElementById("preishinweis").textContent = jd.preishinweis;
-    if (jd.buchung) document.getElementById("buchung").textContent = jd.buchung;
-    if (jd.ablauf && jd.ablauf.length) {
+    var enabled = !!(site && site.checkout && site.checkout.enabled === true);
+    if (jd.preishinweis) document.getElementById("preishinweis").textContent = enabled ? jd.preishinweis : "Die angezeigten Mindestpreise dienen der Orientierung. Ein verbindlicher Gesamtpreis wird vor einem späteren Vertragsabschluss mitgeteilt.";
+    document.getElementById("buchung").textContent = enabled ? (jd.buchung || "") : "Der Direktkauf ist vorübergehend nicht freigegeben. Du kannst unverbindlich anfragen. Bestehende Buchungen bleiben unberührt.";
+    if (enabled && jd.ablauf && jd.ablauf.length) {
       document.getElementById("ablauf").innerHTML = jd.ablauf.map(function (s) {
         var i = s.indexOf(": ");
         return i > 0 ? '<li><strong>' + esc(s.slice(0, i)) + ':</strong> ' + esc(s.slice(i + 2)) + '</li>' : '<li>' + esc(s) + '</li>';
@@ -157,7 +158,7 @@
           '</li>';
       }).join("");
       var price = j.preis ? esc(j.preis) : "Preis folgt";
-      var badge = j.status === "entwurf" ? '<span class="badge">In Vorbereitung</span>'
+      var badge = (!site || !site.checkout || site.checkout.enabled !== true) ? '<span class="badge">Unverbindliche Anfrage</span>' : j.status === "entwurf" ? '<span class="badge">In Vorbereitung</span>'
         : j.status === "anfrage" ? '<span class="badge">Termin nach Vereinbarung</span>'
         : j.status === "kaufbar" ? '<span class="badge">Direkt buchbar</span>' : '';
       return '<article class="journey" id="journey-' + esc(j.id) + '">' +
