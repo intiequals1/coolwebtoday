@@ -53,7 +53,8 @@ Beim Prüfen eines bestehenden Eintrags `erfasst` aktualisieren und oben `stand`
 ### Journey ergänzen oder ändern (`data/journeys.json`)
 
 - `status`: `"entwurf"` zeigt „In Vorbereitung“, `"anfrage"` zeigt „Termin nach Vereinbarung“; jeder andere Wert blendet das Schild aus.
-- `preis`: `null` zeigt „Preis folgt“, sonst den Text, z. B. `"89 € pro Person"`.
+- `preis`: `null` zeigt „Preis folgt“, sonst den Text, z. B. `"105 € Mindestpreis pro Person"`. Die Preise gleichen denen auf digitalpath.at und aladen.at (Gumroad); bei Änderungen alle drei Orte anpassen.
+- `hinweis` (optional): `text`, dazu optional `url` und `linktext`; erscheint als Zusatzzeile unter „Dauer und Format“.
 - `preishinweis`, `buchung`, `ermaessigung`: Hinweise oberhalb der Liste.
 - `stationen[].werkzeuge`: IDs aus `werkzeuge` oder `eigene` (`steckbrief`, `logbuch`, `ki-auftrag`).
 
@@ -87,6 +88,6 @@ Hinweis: coolwebtoday.org leitet derzeit von https auf http um. Nach der Umstell
 ## Vor dem Livegang
 
 - [ ] Impressum, Datenschutz, AGB und Widerrufsbelehrung rechtlich prüfen lassen
-- [ ] Journey-Preise bestätigen (derzeit 49 bis 120 € pro Person)
+- [x] Journey-Preise bestätigt (105 bis 205 € Mindestpreis pro Person, gleich wie digitalpath.at und aladen.at)
 - [ ] Journey-Inhalte und Dauer prüfen und bei Bedarf in `data/journeys.json` anpassen
 - [ ] Werkzeugkatalog: Einträge einmal selbst gegenprüfen

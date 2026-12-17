@@ -1,5 +1,20 @@
 # Änderungsprotokoll
 
+## 2026-12-17 – Journey-Preise an digitalpath.at und aladen.at angeglichen
+
+### Was geändert wurde
+
+- `data/journeys.json`: Preise als Mindestpreise pro Person wie auf digitalpath.at und im Gumroad-Shop aladen.at: Eine Idee klären 105 €, Mit KI an der eigenen Idee arbeiten 155 €, Einen wiederkehrenden Ablauf automatisieren 155 €, Aus Daten eine Antwort gewinnen 130 €, Wissen zur Idee ordnen 105 €, Einen klickbaren Prototyp bauen und testen 205 €, Die eigene Arbeit mitgestalten 155 € (bisher 49 bis 120 € als Endpreise). `preishinweis` nennt Mindestpreise mit freiwilliger höherer Zahlung, `buchung` den Kauf über Gumroad nach Bestätigung.
+- `data/journeys.json`, `journeys.html`: Neues optionales Feld `hinweis`. Bei „Eine Idee klären“ steht, dass der Ideen-Steckbrief kostenlos selbst ausgefüllt werden kann und was die Journey darüber hinaus bietet, mit Link zum Steckbrief.
+- `index.html`: „ab 49 €“ wird „ab 105 €“.
+- `agb.html`, Punkt 4: Mindestpreise statt Endpreise; Zahlung über den Gumroad-Checkout statt Rechnung mit 14 Tagen Zahlungsziel. Stand 17. Dezember 2026.
+- `README.md`: Preisbeispiel, Feld `hinweis` und Prüfpunkt „Journey-Preise“ aktualisiert. `data/site.json`: Stand 17. Dezember 2026.
+
+### Warum
+
+- Die drei eigenen Seiten nannten für dieselben Journeys unterschiedliche Preise und Preisarten (coolwebtoday.org 49–120 € Endpreis, digitalpath.at und aladen.at 105–205 € Mindestpreis). Der Betreiber hat die Preise von aladen.at als Mindestpreise pro Person für alle drei Seiten festgelegt; gebucht wird über Gumroad.
+- Der Ideen-Steckbrief führt kostenlos zum selben Ergebnis, das „Eine Idee klären“ verspricht. Der Hinweis macht den Unterschied sichtbar: die gemeinsame Prüfung der Annahmen und die Schärfung des ersten Schritts.
+
 ## 2026-11-16 – Hinweis „im Aufbau“
 
 ### Was geändert wurde
