@@ -1,5 +1,11 @@
 # Änderungsprotokoll
 
+## 2026-12-17 – Ablauf in fünf Schritten sichtbar (KI-unterstützt, Claude)
+
+- `data/journeys.json`, `journeys.html`: Über den Journeys steht wieder „So läuft es ab“, jetzt mit dem E-Mail-Ablauf: Kauf anfragen, Angebot, Annahme mit Vertragsbestätigung (AGB und Widerrufsbelehrung), Termin über TERMINO oder nach Vereinbarung, Rechnung ohne Umsatzsteuer. Die bisherigen Schritte beschrieben den gesperrten Gumroad-Kauf und waren ausgeblendet.
+- `termin.html`: „gekauft“ wird „gebucht“, weil Journeys nicht mehr über Gumroad gekauft werden.
+- Warum: Vor Vertragsschluss muss klar sein, wie der Vertrag zustande kommt und was folgt; die Schritte entsprechen AGB Punkt 2 und 4 sowie den Vorlagen für Angebot, Vertragsbestätigung und Rechnung.
+
 ## 2026-12-17 – Produktbezogene Kaufanfragen per E-Mail (ChatGPT)
 
 - Alle sieben Journey-Karten öffnen mit „Kauf anfragen“ einen vorbereiteten, unverbindlichen E-Mail-Entwurf. Empfänger aus `data/site.json`, Titel, ID, Preis und Dauer aus `data/journeys.json`. Ergänzbar: Zeitraum, Format, Personenzahl, Name. Kein automatischer Versand, keine Übernahme lokaler Werkzeugdaten.

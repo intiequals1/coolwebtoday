@@ -146,6 +146,13 @@
     if (jd.grundsatz) document.getElementById("grundsatz").textContent = jd.grundsatz;
     if (jd.ermaessigung) document.getElementById("ermaessigung").textContent = jd.ermaessigung;
     document.getElementById("preishinweis").textContent = "Die angezeigten Mindestpreise dienen der Orientierung. Ein verbindlicher Gesamtpreis wird im individuellen Angebot mitgeteilt.";
+    if (jd.ablauf && jd.ablauf.length) {
+      document.getElementById("ablauf").innerHTML = jd.ablauf.map(function (s) {
+        var i = s.indexOf(": ");
+        return i > 0 ? '<li><strong>' + esc(s.slice(0, i)) + ':</strong> ' + esc(s.slice(i + 2)) + '</li>' : '<li>' + esc(s) + '</li>';
+      }).join("");
+      document.getElementById("ablauf-box").hidden = false;
+    }
     document.getElementById("buchung").textContent = "Mit „Kauf anfragen“ öffnest du eine vorbereitete E-Mail zur gewählten Journey. Du kannst sie prüfen, ergänzen und selbst absenden. Die Anfrage ist unverbindlich; du erhältst ein individuelles Angebot.";
 
     document.getElementById("journeys").innerHTML = jd.journeys.map(function (j) {
