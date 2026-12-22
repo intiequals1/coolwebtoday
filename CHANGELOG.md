@@ -1,5 +1,10 @@
 # Änderungsprotokoll
 
+## 2026-12-22 – Link „Freie Termine ansehen“ unter dem Ablauf (KI-unterstützt, Claude)
+
+- `journeys.html`: Unter „So läuft es ab“ führt ein Link zu `termin.html`. Dort stehen der aktuelle TERMINO-Link aus `data/site.json` und das Formular für einen eigenen Terminvorschlag.
+- Warum: Die Terminseite war bisher von keiner Seite aus verlinkt. digitalpath.at verlinkt ebenfalls auf `termin.html`, damit der wöchentlich neue TERMINO-Link nur an einer Stelle gepflegt wird.
+
 ## 2026-12-17 – Ablauf in fünf Schritten sichtbar (KI-unterstützt, Claude)
 
 - `data/journeys.json`, `journeys.html`: Über den Journeys steht wieder „So läuft es ab“, jetzt mit dem E-Mail-Ablauf: Kauf anfragen, Angebot, Annahme mit Vertragsbestätigung (AGB und Widerrufsbelehrung), Termin über TERMINO oder nach Vereinbarung, Rechnung ohne Umsatzsteuer. Die bisherigen Schritte beschrieben den gesperrten Gumroad-Kauf und waren ausgeblendet.
