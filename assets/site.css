@@ -418,6 +418,7 @@ a.tag:hover, a.tag:focus-visible { --tilt: 0deg; }
 .recht .rp { fill: var(--ink-soft); }
 .recht .rt { fill: var(--ink); font: 700 15px var(--body); }
 .recht .rs { fill: var(--ink-soft); font: 400 13px var(--body); }
+.recht .rl { fill: var(--ink); font: 700 12px var(--body); }
 .recht-legende { list-style: none; padding: 0 !important; }
 .recht-legende li { display: flex; align-items: center; gap: 0.6rem; }
 .recht-ampel svg, .recht-legende svg { flex: none; }
