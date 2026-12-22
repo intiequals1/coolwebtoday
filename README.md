@@ -70,6 +70,7 @@ Für jeden neuen Zeitraum auf termino.gv.at eine neue Buchungsliste anlegen (Bez
 ```
 
 Ist `url` leer oder `bis` vorbei, zeigt die Seite „Neue Termine erscheinen hier, sobald ich sie freigebe“. Eine neue Liste statt einer erweiterten, weil TERMINO rät, Buchungslisten mit Buchungen nicht nachträglich zu bearbeiten.
+- `stationen[].erledigt`: prüfbares Merkmal „Erledigt, wenn“; erscheint auf `journeys.html`, `recht.html` und in `werkzeuge/checkliste.html`.
 - `stationen[].werkzeuge`: IDs aus `werkzeuge` oder `eigene` (`steckbrief`, `logbuch`, `ki-auftrag`).
 
 ### Kontakt eintragen (`data/site.json`)
