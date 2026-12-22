@@ -61,15 +61,15 @@ Beim Prüfen eines bestehenden Eintrags `erfasst` aktualisieren und oben `stand`
 
 ### Termine freigeben (`data/site.json`, Seite `termin.html`)
 
-Nach dem Kauf führt Gumroad auf `termin.html?journey=<id>`. Die Seite zeigt den aktuellen TERMINO-Link und ein Formular für einen eigenen Terminvorschlag (öffnet eine E-Mail an `terminEmail`).
+`journeys.html` und digitalpath.at verlinken auf `termin.html`; mit `?journey=<id>` ist die Journey vorausgewählt. Die Seite zeigt den aktuellen TERMINO-Link und ein Formular für einen eigenen Terminvorschlag (öffnet eine E-Mail an `terminEmail`).
 
-Jeden Sonntag auf termino.gv.at eine neue Buchungsliste für die übernächste Woche anlegen und hier eintragen:
+Für jeden neuen Zeitraum auf termino.gv.at eine neue Buchungsliste anlegen (Bezeichnung „Einstiegstermin: Digitalisierung“, 120 Minuten je Termin) und hier eintragen:
 
 ```json
 "termino": { "url": "https://www.termino.gv.at/meet/…", "ab": "2027-01-04", "bis": "2027-01-10" }
 ```
 
-Ist `url` leer oder `bis` vorbei, zeigt die Seite „Die nächsten Termine gebe ich am Sonntag frei“. Eine neue Liste statt einer erweiterten, weil TERMINO rät, Buchungslisten mit Buchungen nicht nachträglich zu bearbeiten.
+Ist `url` leer oder `bis` vorbei, zeigt die Seite „Neue Termine erscheinen hier, sobald ich sie freigebe“. Eine neue Liste statt einer erweiterten, weil TERMINO rät, Buchungslisten mit Buchungen nicht nachträglich zu bearbeiten.
 - `stationen[].werkzeuge`: IDs aus `werkzeuge` oder `eigene` (`steckbrief`, `logbuch`, `ki-auftrag`).
 
 ### Kontakt eintragen (`data/site.json`)

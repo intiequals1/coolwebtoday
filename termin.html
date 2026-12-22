@@ -47,7 +47,7 @@
       <div class="hero-text">
         <p class="eyebrow">Termin</p>
         <h1>Termin für deine Journey wählen</h1>
-        <p class="lead">Termine gebe ich jeweils eine Woche im Voraus frei: immer sonntags für die übernächste Woche. Du wählst einen freien Termin auf TERMINO oder schickst mir einen eigenen Vorschlag.</p>
+        <p class="lead">Du wählst einen freien Einstiegstermin auf TERMINO oder schickst mir einen eigenen Vorschlag. Ein Einstiegstermin dauert 120 Minuten. Braucht deine Journey länger, vereinbaren wir einen Folgetermin.</p>
       </div>
     </div>
   </section>
@@ -149,7 +149,7 @@
       $("termine").innerHTML = (zeit ? "<p>Freigegeben: <strong>" + esc(zeit) + "</strong></p>" : "") +
         '<p><a class="btn" href="' + esc(t.url) + '" rel="noopener" target="_blank">Termin auf TERMINO wählen ↗</a></p>';
     } else {
-      $("termine").innerHTML = "<p>Gerade sind keine Termine freigegeben. Die nächsten gebe ich am Sonntag frei. Du kannst mir unten einen Vorschlag schicken.</p>";
+      $("termine").innerHTML = "<p>Gerade sind keine Termine freigegeben. Neue Termine erscheinen hier, sobald ich sie freigebe. Du kannst mir unten einen Vorschlag schicken.</p>";
     }
   }
 

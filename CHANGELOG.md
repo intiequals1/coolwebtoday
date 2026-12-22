@@ -1,5 +1,14 @@
 # Änderungsprotokoll
 
+## 2026-12-22 – AGB ohne Stornogebühren, Texte zu Terminen und Datenschutz (KI-unterstützt, Claude)
+
+- `agb.html` (Stand 22. Dezember 2026): Punkt 1 mit Telefonnummer; Punkt 2 ohne die Frist „eine Woche im Voraus“; Punkt 5 ohne Stornogebühren, auch bei kurzfristiger Absage oder Nichterscheinen. Punkt 4 (Preise und Zahlung) ist unverändert.
+- `widerruf.html`: Telefonnummer ergänzt.
+- `termin.html`, `data/journeys.json`: Frist entfernt; Einstiegstermin dauert 120 Minuten, bei längeren Journeys gibt es einen Folgetermin. Ohne freigegebene Liste wird kein fester Tag mehr versprochen.
+- `datenschutz.html`: TERMINO als Buchungsplattform beschrieben, Google (Gmail und Kalender) als Empfänger ergänzt.
+- `README.md`: Abschnitt „Termine freigeben“ beschreibt den Ablauf ohne Gumroad.
+- Warum: Die Telefonnummer gehört zu den vorvertraglichen Angaben gegenüber Verbrauchern (§ 4 FAGG). Der Betreiber verzichtet auf Stornogebühren. Die Frist entsprach nicht mehr den freigegebenen Terminen.
+
 ## 2026-12-22 – TERMINO-Buchungsliste 12.–22. Jänner 2027 (KI-unterstützt, Claude)
 
 - `data/site.json`: `termino` mit der neuen Buchungsliste „Einstiegstermin: Digitalisierung“ (zehn Termine zu je 120 Minuten, 12. bis 22.01.2027), `stand` 2026-12-22.
