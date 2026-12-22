@@ -2,10 +2,10 @@
 
 ## 2026-12-22 – AGB ohne Stornogebühren, Texte zu Terminen und Datenschutz (KI-unterstützt, Claude)
 
-- `agb.html` (Stand 22. Dezember 2026): Punkt 1 mit Telefonnummer; Punkt 2 ohne die Frist „eine Woche im Voraus“; Punkt 5 ohne Stornogebühren, auch bei kurzfristiger Absage oder Nichterscheinen. Punkt 4: Rechnung nach Abschluss der vereinbarten Gespräche und nach persönlicher Absprache, zahlbar 14 Tage ab Rechnungsdatum, zum im Angebot vereinbarten Gesamtpreis.
+- `agb.html` (Stand 22. Dezember 2026): Punkt 1 mit Telefonnummer; Punkt 2 ohne die Frist „eine Woche im Voraus“; Punkt 5 ohne Stornogebühren, auch bei kurzfristiger Absage oder Nichterscheinen. Punkt 4: Kosten nur für Beratungsgespräche mit vorher angenommenem Angebot, auch beim ersten Gespräch; eigenes Angebot für fortgeführte Beratung; Rechnung nach Abschluss der Gespräche und nach persönlicher Absprache, zahlbar 14 Tage ab Rechnungsdatum, zum im Angebot vereinbarten Gesamtpreis.
 - `widerruf.html`: Telefonnummer ergänzt.
 - `data/journeys.json`: Ablauf-Schritt „Rechnung“ wie AGB Punkt 4.
-- `termin.html`, `data/journeys.json`: Frist entfernt; Einstiegstermin dauert 120 Minuten, bei längeren Journeys gibt es einen Folgetermin. Ohne freigegebene Liste wird kein fester Tag mehr versprochen.
+- `termin.html`, `data/journeys.json`: Frist entfernt; Einstiegstermin ist Teil der Journey, setzt ein angenommenes Angebot voraus und dauert 120 Minuten, bei längeren Journeys gibt es einen Folgetermin. Ohne freigegebene Liste wird kein fester Tag mehr versprochen.
 - `datenschutz.html`: TERMINO als Buchungsplattform beschrieben, Google (Gmail und Kalender) als Empfänger ergänzt.
 - `README.md`: Abschnitt „Termine freigeben“ beschreibt den Ablauf ohne Gumroad.
 - Warum: Die Telefonnummer gehört zu den vorvertraglichen Angaben gegenüber Verbrauchern (§ 4 FAGG). Der Betreiber verzichtet auf Stornogebühren. Die Frist entsprach nicht mehr den freigegebenen Terminen.
