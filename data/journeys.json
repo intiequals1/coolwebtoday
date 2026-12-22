@@ -1,6 +1,6 @@
 {
   "stand": "2026-12-17",
-  "grundsatz": "Du bestimmst die Reihenfolge der Stationen und kannst jederzeit aufhören. Möchtest du eine Station weglassen oder ändern, halten wir das in deiner Checkliste fest. Zweck ist, Werkzeuge auszuprobieren und in eigenen Worten zu erklären. Ich kenne nicht jedes Werkzeug selbst; wir erkunden es gemeinsam. Es gibt keine Prüfung und keine Bewertung.",
+  "grundsatz": "Du bestimmst die Reihenfolge der Stationen und kannst jederzeit aufhören. Möchtest du eine Station weglassen oder ändern, vereinbaren wir das per E-Mail. Zweck ist, Werkzeuge auszuprobieren und in eigenen Worten zu erklären. Ich kenne nicht jedes Werkzeug selbst; wir erkunden es gemeinsam. Es gibt keine Prüfung und keine Bewertung.",
   "ermaessigung": "Für Menschen mit geringem Einkommen sind Gutscheine oder geförderte Plätze geplant.",
   "journeys": [
     {
@@ -22,7 +22,6 @@
         {
           "titel": "Die Idee in eigenen Worten aufschreiben",
           "text": "Welche Frage steht am Anfang? Für wen ist die Idee gedacht?",
-          "erledigt": "Du hast den Ideen-Steckbrief ausprobiert und mir deine Frage und deine Zielgruppe erklärt.",
           "werkzeuge": [
             "steckbrief"
           ]
@@ -30,7 +29,6 @@
         {
           "titel": "Annahmen sichtbar machen",
           "text": "Zeichne auf, wer beteiligt ist und was du über diese Menschen annimmst.",
-          "erledigt": "Du hast Excalidraw ausprobiert und mir erklärt, wer beteiligt ist und was du über diese Menschen annimmst.",
           "werkzeuge": [
             "excalidraw"
           ]
@@ -38,7 +36,6 @@
         {
           "titel": "Den ersten kleinen Schritt wählen",
           "text": "Welcher Schritt zeigt am schnellsten, ob eine Annahme stimmt?",
-          "erledigt": "Du hast deinen ersten Schritt im Steckbrief festgehalten und mir erklärt, was er zeigen soll.",
           "werkzeuge": [
             "steckbrief"
           ]
@@ -46,7 +43,6 @@
         {
           "titel": "Rückschau",
           "text": "Was ist jetzt klarer als vorher? Was bleibt offen?",
-          "erledigt": "Du hast mir erklärt, was klarer ist und was offen bleibt.",
           "werkzeuge": []
         }
       ]
@@ -65,7 +61,6 @@
         {
           "titel": "Einen Auftrag formulieren",
           "text": "Was soll entstehen, für wen, und woran erkennst du ein gutes Ergebnis?",
-          "erledigt": "Du hast den KI-Auftrag-Baukasten ausprobiert und mir deinen Auftrag erklärt.",
           "werkzeuge": [
             "ki-auftrag"
           ]
@@ -73,7 +68,6 @@
         {
           "titel": "Lokal und online vergleichen",
           "text": "Derselbe Auftrag an ein Modell auf deinem Rechner und an einen Online-Dienst.",
-          "erledigt": "Du hast denselben Auftrag lokal und online ausprobiert und mir die Unterschiede erklärt.",
           "werkzeuge": [
             "lm-studio",
             "le-chat"
@@ -82,7 +76,6 @@
         {
           "titel": "Ergebnisse prüfen",
           "text": "Stimmen Fakten und Quellen? Was hättest du ohne KI anders gemacht?",
-          "erledigt": "Du hast ein Ergebnis geprüft und mir erklärt, wie du vorgegangen bist.",
           "werkzeuge": [
             "logbuch"
           ]
@@ -90,7 +83,6 @@
         {
           "titel": "KI-Nutzung offenlegen",
           "text": "Wie sagst du anderen, wo KI mitgearbeitet hat?",
-          "erledigt": "Du hast mir erklärt, wie du anderen sagst, wo KI mitgearbeitet hat.",
           "werkzeuge": []
         }
       ]
@@ -109,7 +101,6 @@
         {
           "titel": "Den Ablauf aufzeichnen",
           "text": "Welche Schritte machst du heute von Hand, und in welcher Reihenfolge?",
-          "erledigt": "Du hast draw.io ausprobiert und mir deinen heutigen Ablauf erklärt.",
           "werkzeuge": [
             "drawio"
           ]
@@ -117,7 +108,6 @@
         {
           "titel": "Das passende Werkzeug wählen",
           "text": "Auf dem Telefon, auf dem eigenen Rechner oder als Online-Dienst?",
-          "erledigt": "Du hast ein Werkzeug gewählt und mir erklärt, warum.",
           "werkzeuge": [
             "kurzbefehle",
             "n8n",
@@ -127,7 +117,6 @@
         {
           "titel": "Bauen und testen",
           "text": "Erst mit Beispieldaten, dann mit echten.",
-          "erledigt": "Du hast den Ablauf mit Beispieldaten und mit echten Daten ausprobiert und mir erklärt, was er macht.",
           "werkzeuge": [
             "kurzbefehle",
             "n8n"
@@ -136,7 +125,6 @@
         {
           "titel": "Hürden festhalten",
           "text": "Wo bist du hängen geblieben, und was hat geholfen?",
-          "erledigt": "Du hast mir erklärt, wo du hängen geblieben bist und was geholfen hat.",
           "werkzeuge": [
             "logbuch"
           ]
@@ -157,7 +145,6 @@
         {
           "titel": "Die Frage schärfen",
           "text": "Was genau willst du wissen, und welche Spalten brauchst du dafür?",
-          "erledigt": "Du hast mir erklärt, was du wissen willst und welche Spalten du dafür brauchst.",
           "werkzeuge": [
             "steckbrief"
           ]
@@ -165,7 +152,6 @@
         {
           "titel": "Die Tabelle aufräumen",
           "text": "Leere Zeilen, doppelte Einträge, uneinheitliche Schreibweisen.",
-          "erledigt": "Du hast LibreOffice mit deiner Tabelle ausprobiert und mir erklärt, was du aufgeräumt hast.",
           "werkzeuge": [
             "libreoffice"
           ]
@@ -173,7 +159,6 @@
         {
           "titel": "Ein Diagramm gestalten",
           "text": "Welche Darstellung beantwortet deine Frage am direktesten?",
-          "erledigt": "Du hast RAWGraphs ausprobiert und mir dein Diagramm erklärt.",
           "werkzeuge": [
             "rawgraphs"
           ]
@@ -181,7 +166,6 @@
         {
           "titel": "Das Ergebnis gegenprüfen",
           "text": "Würde jemand anderes mit denselben Daten zum selben Schluss kommen?",
-          "erledigt": "Du hast dein Ergebnis gegengeprüft und mir erklärt, wie du vorgegangen bist.",
           "werkzeuge": [
             "knime"
           ]
@@ -202,7 +186,6 @@
         {
           "titel": "Sammeln",
           "text": "Was gehört zur Idee, und wo liegt es heute?",
-          "erledigt": "Du hast Obsidian oder Joplin ausprobiert und mir erklärt, was zu deiner Idee gehört und wo es liegt.",
           "werkzeuge": [
             "obsidian",
             "joplin"
@@ -211,7 +194,6 @@
         {
           "titel": "Quellen festhalten",
           "text": "Woher stammt eine Information, und wie zitierst du sie?",
-          "erledigt": "Du hast Zotero ausprobiert und mir erklärt, woher deine Quellen stammen.",
           "werkzeuge": [
             "zotero"
           ]
@@ -219,7 +201,6 @@
         {
           "titel": "Gemeinsam weiterschreiben",
           "text": "Ein Dokument, an dem andere mitarbeiten können.",
-          "erledigt": "Du hast CryptPad ausprobiert und mir erklärt, wie andere mitarbeiten können.",
           "werkzeuge": [
             "cryptpad"
           ]
@@ -240,7 +221,6 @@
         {
           "titel": "Skizzieren",
           "text": "Die wichtigsten Bildschirme auf Papier oder im Browser.",
-          "erledigt": "Du hast Excalidraw ausprobiert und mir die wichtigsten Bildschirme erklärt.",
           "werkzeuge": [
             "excalidraw"
           ]
@@ -248,7 +228,6 @@
         {
           "titel": "Klickbar machen",
           "text": "Aus der Skizze wird ein Entwurf, den man bedienen kann.",
-          "erledigt": "Du hast Penpot ausprobiert und mir erklärt, wie man deinen Entwurf bedient.",
           "werkzeuge": [
             "penpot"
           ]
@@ -256,7 +235,6 @@
         {
           "titel": "Mit Menschen testen",
           "text": "Zwei Personen probieren den Entwurf aus. Du notierst, wo sie zögern.",
-          "erledigt": "Zwei Personen haben deinen Entwurf ausprobiert, und du hast mir erklärt, wo sie gezögert haben.",
           "werkzeuge": [
             "logbuch"
           ]
@@ -264,7 +242,6 @@
         {
           "titel": "Barrieren prüfen",
           "text": "Kann man den Entwurf mit der Tastatur und mit einem Screenreader nutzen?",
-          "erledigt": "Du hast deinen Entwurf mit Tastatur und Screenreader ausprobiert und mir erklärt, was dir aufgefallen ist.",
           "werkzeuge": [
             "wave",
             "nvda"
@@ -290,7 +267,6 @@
         {
           "titel": "Den eigenen Ablauf aufschreiben",
           "text": "Welche Schritte machst du, und wo wird es mühsam?",
-          "erledigt": "Du hast die Ablauf-Werkbank ausprobiert und mir deine Schritte erklärt.",
           "werkzeuge": [
             "ablauf"
           ]
@@ -298,7 +274,6 @@
         {
           "titel": "Hürden festhalten",
           "text": "Wo bleibst du hängen, und was hilft dir weiter?",
-          "erledigt": "Du hast mir erklärt, wo du hängen bleibst und was dir hilft.",
           "werkzeuge": [
             "logbuch"
           ]
@@ -306,7 +281,6 @@
         {
           "titel": "Die passende Darstellung finden",
           "text": "Text, Symbole, Vorlesen oder Signale: Was macht Arbeitsanweisungen für dich klar?",
-          "erledigt": "Du hast eine Darstellung ausprobiert und mir erklärt, was dir daran klar oder unklar ist.",
           "werkzeuge": [
             "ablauf"
           ]
@@ -314,7 +288,6 @@
         {
           "titel": "Entscheiden, was Technik übernimmt",
           "text": "Selbst machen, unterstützen lassen oder automatisieren. Du entscheidest pro Schritt, nicht die Maschine.",
-          "erledigt": "Du hast für jeden Schritt entschieden und mir deine Entscheidungen erklärt.",
           "werkzeuge": [
             "ablauf"
           ]
@@ -322,7 +295,6 @@
         {
           "titel": "Einen Schritt ausprobieren",
           "text": "Einen unterstützten Schritt mit einem einfachen Werkzeug testen und danach nachschärfen.",
-          "erledigt": "Du hast einen Schritt mit einem Werkzeug ausprobiert und mir erklärt, was du ändern würdest.",
           "werkzeuge": [
             "kurzbefehle",
             "n8n",
@@ -335,9 +307,9 @@
   "preishinweis": "Die Preise sind Mindestpreise pro Person; eine freiwillige höhere Zahlung ist möglich. Als Kleinunternehmer wird keine Umsatzsteuer ausgewiesen.",
   "ablauf": [
     "Kauf anfragen: Der Button öffnet eine vorbereitete E-Mail an mich. Die Anfrage ist unverbindlich.",
-    "Angebot: Du bekommst per E-Mail ein Angebot mit Checkliste, Termin, Gesamtpreis und allen Vertragsinformationen, dazu meine AGB als PDF. In der Checkliste steht bei jedem Punkt, wann er erledigt ist.",
+    "Angebot: Du bekommst per E-Mail ein Angebot mit Leistungspunkten, Termin, Gesamtpreis und allen Vertragsinformationen, dazu meine AGB als PDF. Bei jedem Punkt steht, wann er erledigt ist.",
     "Annahme: Antwortest du mit „Ich nehme das Angebot an und stimme deinen AGB zu“, ist der Vertrag geschlossen. Ich bestätige ihn per E-Mail, wieder mit den AGB und der Widerrufsbelehrung als PDF.",
     "Termin: aus den freien Terminen auf TERMINO (termino.gv.at) oder wie im Angebot vereinbart.",
-    "Rechnung: Kosten entstehen nur für Beratungsgespräche, die in einem vorher angenommenen Angebot vereinbart sind, zum dort genannten Gesamtpreis. Die Rechnung bekommst du per E-Mail als PDF, sobald alle Punkte der Checkliste erledigt sind. Ich bespreche sie vorher persönlich mit dir. Sie ist innerhalb von 14 Tagen ab Rechnungsdatum zahlbar. Als Kleinunternehmer verrechne ich keine Umsatzsteuer."
+    "Rechnung: Kosten entstehen nur für Beratungsgespräche, die in einem vorher angenommenen Angebot vereinbart sind, zum dort genannten Gesamtpreis. Die Rechnung bekommst du per E-Mail als PDF, sobald alle Leistungspunkte des Angebots erledigt sind. Ich bespreche sie vorher persönlich mit dir. Sie ist innerhalb von 14 Tagen ab Rechnungsdatum zahlbar. Als Kleinunternehmer verrechne ich keine Umsatzsteuer."
   ]
 }

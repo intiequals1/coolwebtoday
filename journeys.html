@@ -56,12 +56,12 @@
       <div class="section-head">
         <h2 id="liste-titel">Journeys</h2>
         <div class="notice">
-          <p id="grundsatz">Du bestimmst die Reihenfolge der Stationen und kannst jederzeit aufhören. Möchtest du eine Station weglassen oder ändern, halten wir das in deiner Checkliste fest. Zweck ist, Werkzeuge auszuprobieren und in eigenen Worten zu erklären. Ich kenne nicht jedes Werkzeug selbst; wir erkunden es gemeinsam. Es gibt keine Prüfung und keine Bewertung.</p>
+          <p id="grundsatz">Du bestimmst die Reihenfolge der Stationen und kannst jederzeit aufhören. Möchtest du eine Station weglassen oder ändern, vereinbaren wir das per E-Mail. Zweck ist, Werkzeuge auszuprobieren und in eigenen Worten zu erklären. Ich kenne nicht jedes Werkzeug selbst; wir erkunden es gemeinsam. Es gibt keine Prüfung und keine Bewertung.</p>
         </div>
         <div class="prose" id="ablauf-box" hidden>
           <h3>So läuft es ab</h3>
           <ol id="ablauf"></ol>
-          <p><a href="termin.html">Freie Termine ansehen</a> oder einen eigenen Termin vorschlagen. Den Stand siehst du in der <a href="werkzeuge/checkliste.html">Journey-Checkliste</a>.</p>
+          <p><a href="termin.html">Freie Termine ansehen</a> oder einen eigenen Termin vorschlagen.</p>
         </div>
         <p class="muted"><span id="buchung"></span> <span id="preishinweis"></span> <span id="ermaessigung"></span> Was jeder Schritt für dich bedeutet, erklärt <a href="recht.html">Recht, verständlich erklärt</a>. Es gelten die <a href="agb.html">AGB</a> und das <a href="widerruf.html">Widerrufsrecht</a>.</p>
       </div>
@@ -162,7 +162,7 @@
         var uses = (s.werkzeuge || []).map(function (id) { return toolLink(id, names, own); }).join("");
         return '<li class="station"><span class="station-dot" aria-hidden="true">' + (i + 1) + '</span>' +
           '<b>' + esc(s.titel) + '</b>' +
-          '<p>' + esc(s.text) + (s.erledigt ? '<br><strong>Erledigt, wenn:</strong> ' + esc(s.erledigt) : '') + '</p>' +
+          '<p>' + esc(s.text) + '</p>' +
           (uses ? '<div class="uses"><span class="sr-only">Werkzeuge:</span>' + uses + '</div>' : '<div></div>') +
           '</li>';
       }).join("");

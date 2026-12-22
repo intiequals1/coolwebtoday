@@ -2,11 +2,11 @@
 
 ## 2026-12-22 – AGB ohne Stornogebühren, Texte zu Terminen und Datenschutz (KI-unterstützt, Claude)
 
-- `agb.html` (Stand 22. Dezember 2026): Punkt 1 mit Telefonnummer; Punkt 2 ohne die Frist „eine Woche im Voraus“; Punkt 5 ohne Stornogebühren, auch bei kurzfristiger Absage oder Nichterscheinen. Punkt 4: Kosten nur für Beratungsgespräche mit vorher angenommenem Angebot, auch beim ersten Gespräch; eigenes Angebot für fortgeführte Beratung; Rechnung nach Abschluss der Gespräche und nach persönlicher Absprache, zahlbar 14 Tage ab Rechnungsdatum, zum im Angebot vereinbarten Gesamtpreis.
+- `agb.html` (Stand 23. Dezember 2026): Punkt 1 mit Telefonnummer; Punkt 2 ohne die Frist „eine Woche im Voraus“; Punkt 5 ohne Stornogebühren, auch bei kurzfristiger Absage oder Nichterscheinen. Punkt 4: Kosten nur für Beratungsgespräche mit vorher angenommenem Angebot, auch beim ersten Gespräch; eigenes Angebot für fortgeführte Beratung; Rechnung nach Abschluss der Gespräche und nach persönlicher Absprache, zahlbar 14 Tage ab Rechnungsdatum, zum im Angebot vereinbarten Gesamtpreis.
 - `recht.html` (neu), `assets/site.css`: Rechtsbereich mit drei Ablaufdiagrammen, Ampeln und Verkehrszeichen, Erklärung aller AGB-Punkte und Rechtsgrundlagen nach Ebene. Im Fuß aller Seiten und auf `journeys.html` verlinkt.
 - `agb.html`: Punkt 7 regelt Termine innerhalb der Rücktrittsfrist (§ 10 FAGG).
-- `werkzeuge/checkliste.html` (neu): digitale Journey-Checkliste. `data/journeys.json` nennt pro Station, wann sie erledigt ist (`erledigt`).
-- `agb.html`: Punkte 3 und 4 knüpfen Umfang und Rechnung an die Checkliste im Angebot.
+- `agb.html`: Punkte 3 und 4 knüpfen Umfang und Rechnung an die Leistungspunkte im Angebot.
+- `datenschutz.html`: Abschnitt zu Notizen und Protokollen aus Beratungsgesprächen.
 - `widerruf.html`: Telefonnummer ergänzt.
 - `data/journeys.json`: Ablauf-Schritt „Rechnung“ wie AGB Punkt 4.
 - `termin.html`, `data/journeys.json`: Frist entfernt; Einstiegstermin ist Teil der Journey, setzt ein angenommenes Angebot voraus und dauert 120 Minuten, bei längeren Journeys gibt es einen Folgetermin. Ohne freigegebene Liste wird kein fester Tag mehr versprochen.
