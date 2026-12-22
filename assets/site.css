@@ -407,3 +407,21 @@ a.tag:hover, a.tag:focus-visible { --tilt: 0deg; }
 .site-notice { border-bottom: 1px solid var(--line); background: var(--board); color: var(--ink-soft); font-size: var(--step--1); line-height: 1.5; padding: 0.6rem 1.25rem; }
 .site-notice p { max-width: 72rem; margin: 0 auto; }
 .site-notice strong { color: var(--ink); }
+
+/* Seite „Recht“ */
+.recht-defs { position: absolute; }
+.recht-chart, .recht-tabelle { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); padding: 0.75rem; }
+.recht-chart svg { display: block; width: 100%; min-width: 600px; height: auto; }
+.recht .rk { fill: var(--ground); stroke: var(--line); }
+.recht .rd { fill: var(--surface); stroke: var(--ink-soft); stroke-width: 1.5; }
+.recht .ra { fill: none; stroke: var(--ink-soft); stroke-width: 1.8; }
+.recht .rp { fill: var(--ink-soft); }
+.recht .rt { fill: var(--ink); font: 700 15px var(--body); }
+.recht .rs { fill: var(--ink-soft); font: 400 13px var(--body); }
+.recht-legende { list-style: none; padding: 0 !important; }
+.recht-legende li { display: flex; align-items: center; gap: 0.6rem; }
+.recht-ampel svg, .recht-legende svg { flex: none; }
+.recht-legende .recht-ampel { min-width: 8.5rem; }
+.recht-ampel { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; white-space: nowrap; }
+.recht-tabelle table { border-collapse: collapse; width: 100%; min-width: 600px; font-size: 0.92em; }
+.recht-tabelle th, .recht-tabelle td { text-align: left; vertical-align: top; padding: 0.6rem; border-bottom: 1px solid var(--line); }
