@@ -5,6 +5,7 @@
 - `agb.html` (Stand 23. Dezember 2026): Punkt 1 mit Telefonnummer; Punkt 2 ohne die Frist „eine Woche im Voraus“; Punkt 5 ohne Stornogebühren, auch bei kurzfristiger Absage oder Nichterscheinen. Punkt 4: Kosten nur für Beratungsgespräche mit vorher angenommenem Angebot, auch beim ersten Gespräch; eigenes Angebot für fortgeführte Beratung; Rechnung nach Abschluss der Gespräche und nach persönlicher Absprache, zahlbar 14 Tage ab Rechnungsdatum, zum im Angebot vereinbarten Gesamtpreis.
 - `recht.html` (neu), `assets/site.css`: Rechtsbereich mit drei Ablaufdiagrammen, Ampeln und Verkehrszeichen, Erklärung aller AGB-Punkte und Rechtsgrundlagen nach Ebene. Im Fuß aller Seiten und auf `journeys.html` verlinkt.
 - `agb.html`: Punkt 7 regelt Termine innerhalb der Rücktrittsfrist (§ 10 FAGG).
+- `agb.html`: Punkt 5 regelt das vorzeitige Ende einer Journey im Einzelfall, höchstens zum Gesamtpreis.
 - `agb.html`: Punkte 3 und 4 knüpfen Umfang und Rechnung an die Leistungspunkte im Angebot.
 - `datenschutz.html`: Abschnitt zu Notizen und Protokollen aus Beratungsgesprächen.
 - `widerruf.html`: Telefonnummer ergänzt.
