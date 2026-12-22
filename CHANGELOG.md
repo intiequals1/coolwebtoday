@@ -1,5 +1,11 @@
 # Änderungsprotokoll
 
+## 2026-12-22 – Fragebogen für Digitalisierungsvorhaben als PDF (KI-unterstützt, Claude)
+
+- `assets/fragebogen-digitalisierungsvorhaben.pdf`, `werkstatt.html`: ausfüllbares PDF, verlinkt unter „Werkzeuge der Werkstatt“.
+- Datenschutz: Absatz zu Zweck, Rechtsgrundlage und Löschfrist der Angaben aus dem Fragebogen.
+- Warum: Wer ein Vorhaben hat, kann es in etwa zehn Minuten strukturiert beschreiben. Das PDF ist ausfüllbar und überträgt selbst nichts; es wird per E-Mail zurückgeschickt.
+
 ## 2026-12-22 – Link „Freie Termine ansehen“ unter dem Ablauf (KI-unterstützt, Claude)
 
 - `journeys.html`: Unter „So läuft es ab“ führt ein Link zu `termin.html`. Dort stehen der aktuelle TERMINO-Link aus `data/site.json` und das Formular für einen eigenen Terminvorschlag.
