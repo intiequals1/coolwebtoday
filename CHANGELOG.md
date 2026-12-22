@@ -1,5 +1,10 @@
 # Änderungsprotokoll
 
+## 2026-12-22 – TERMINO-Buchungsliste 12.–22. Jänner 2027 (KI-unterstützt, Claude)
+
+- `data/site.json`: `termino` mit der neuen Buchungsliste „Einstiegstermin: Digitalisierung“ (zehn Termine zu je 120 Minuten, 12. bis 22.01.2027), `stand` 2026-12-22.
+- `termin.html`: Statt „Bitte gib bei der Buchung an, welche Journey du gebucht hast“ steht „Bitte buche mit derselben E-Mail-Adresse wie bei deiner Anfrage“. Die Liste erlaubt keine Kommentare; die Zuordnung zur Anfrage läuft über die E-Mail-Adresse.
+
 ## 2026-12-22 – Fragebogen für Digitalisierungsvorhaben als PDF (KI-unterstützt, Claude)
 
 - `assets/fragebogen-digitalisierungsvorhaben.pdf`, `werkstatt.html`: ausfüllbares PDF, verlinkt unter „Werkzeuge der Werkstatt“.

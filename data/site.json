@@ -1,6 +1,6 @@
 {
   "name": "CoolWebToday",
-  "stand": "2026-12-17",
+  "stand": "2026-12-22",
   "kontakt": {
     "email": "claudiu@dangulea.at",
     "hinweis": "Die Kontaktadresse wird in Kürze ergänzt."
@@ -8,9 +8,9 @@
   "digitalpath": "https://www.digitalpath.at/#labor",
   "terminEmail": "claudiu.dangulea@gmail.com",
   "termino": {
-    "url": "",
-    "ab": "",
-    "bis": ""
+    "url": "https://www.termino.gv.at/meet/b/41dc96059d70f1272bb49a552f044c3b-675911",
+    "ab": "2027-01-12",
+    "bis": "2027-01-22"
   },
   "checkout": {
     "enabled": false,
