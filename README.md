@@ -21,6 +21,8 @@ data/werkzeuge.json     Werkzeugkatalog
 data/journeys.json      Journeys
 assets/                 CSS, JS, Schriften (selbst gehostet, SIL Open Font License)
 CNAME                   Eigene Domain für GitHub Pages
+legal-check.json        Einstellungen für den Rechts- und Mindestangaben-Check
+scripts/legal-check/    Skript dazu (Kopie aus digitalpath-site)
 ```
 
 ## Inhalte aktualisieren
@@ -85,6 +87,14 @@ python3 -m http.server 8000
 ```
 
 Dann http://localhost:8000 im Browser öffnen.
+
+## Rechts- und Mindestangaben prüfen
+
+```
+python3 -I scripts/legal-check/check_site.py --root .
+```
+
+Der Check läuft auch bei jedem Pull Request, bei Änderungen auf `main` und montags. Er meldet fehlende Links auf Impressum und Datenschutz, abweichende E-Mail-Adressen und extern geladene Ressourcen. Er blockiert nichts und ersetzt keine rechtliche Prüfung.
 
 ## Veröffentlichen mit GitHub Pages
 
