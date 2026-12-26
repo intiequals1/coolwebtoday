@@ -1,5 +1,10 @@
 # Änderungsprotokoll
 
+## 2026-12-26 – Datenschutz: Protokolle zu Beratungsgesprächen (KI-unterstützt, Claude)
+
+- `datenschutz.html`: Absatz zu Zweck, Inhalt, Rechtsgrundlage und Aufbewahrung der Gesprächsprotokolle; Stand 26. Dezember 2026.
+- Warum: Das Impressum von dangulea.at verweist für die Verwendung der Protokolle auf diese Seite, der Absatz fehlte.
+
 ## 2026-12-22 – TERMINO-Buchungsliste 12.–22. Jänner 2027 (KI-unterstützt, Claude)
 
 - `data/site.json`: `termino` mit der neuen Buchungsliste „Einstiegstermin: Digitalisierung“ (zehn Termine zu je 120 Minuten, 12. bis 22.01.2027), `stand` 2026-12-22.
