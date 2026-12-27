@@ -1,5 +1,10 @@
 # Änderungsprotokoll
 
+## 2026-12-27 – Terminvorschläge an die einheitliche Kontaktadresse (KI-unterstützt, Claude)
+
+- `data/site.json`: `terminEmail` ist jetzt claudiu@dangulea.at, wie `kontakt.email`.
+- Warum: Auf der Website soll es nur eine Kontaktadresse geben.
+
 ## 2026-12-26 – Datenschutz: Protokolle zu Beratungsgesprächen (KI-unterstützt, Claude)
 
 - `datenschutz.html`: Absatz zu Zweck, Inhalt, Rechtsgrundlage und Aufbewahrung der Gesprächsprotokolle; Stand 26. Dezember 2026.
