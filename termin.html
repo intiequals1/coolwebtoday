@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Termin wählen · CoolWebToday</title>
+<title>Termin abstimmen · CoolWebToday</title>
 <link rel="canonical" href="https://www.coolwebtoday.org/termin.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Termin wählen · CoolWebToday">
-<meta property="og:description" content="Termin für eine gebuchte Journey wählen: aktuelle Termine auf TERMINO oder eigener Vorschlag.">
+<meta property="og:title" content="Termin abstimmen · CoolWebToday">
+<meta property="og:description" content="Termine werden nach unverbindlicher Anfrage und persönlicher Vereinbarung abgestimmt.">
 <meta property="og:url" content="https://www.coolwebtoday.org/termin.html">
 <meta property="og:site_name" content="CoolWebToday">
 <meta property="og:locale" content="de_AT">
@@ -16,7 +16,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="CoolWebToday – Digitale Werkzeuge ausprobieren. Ohne Druck, ohne Bewertung.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="Termin für eine gebuchte Journey wählen: aktuelle Termine auf TERMINO oder eigener Vorschlag.">
+<meta name="description" content="Termine werden nach unverbindlicher Anfrage und persönlicher Vereinbarung abgestimmt.">
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -46,8 +46,8 @@
     <div class="wrap">
       <div class="hero-text">
         <p class="eyebrow">Termin</p>
-        <h1>Termin für deine Journey wählen</h1>
-        <p class="lead">Termine gebe ich jeweils eine Woche im Voraus frei: immer sonntags für die übernächste Woche. Du wählst einen freien Termin auf TERMINO oder schickst mir einen eigenen Vorschlag.</p>
+        <h1>Termin für deine Journey abstimmen</h1>
+        <p class="lead">Termine werden nicht öffentlich zur Direktbuchung freigegeben. Nach einer unverbindlichen Anfrage und vorheriger persönlicher Vereinbarung stimmen wir den Termin ab.</p>
       </div>
     </div>
   </section>
@@ -55,9 +55,9 @@
   <section class="section" aria-labelledby="termine-titel">
     <div class="wrap">
       <div class="prose">
-        <h2 id="termine-titel">Freie Termine</h2>
-        <div id="termine"><p class="muted">Termine werden geladen …</p></div>
-        <p class="muted">TERMINO (termino.gv.at) ist eine Terminplattform des Bundesministeriums für Finanzen. Für die Buchung gibst du dort Namen und E-Mail-Adresse an; es gilt die <a class="ext" href="https://www.termino.gv.at/meet/de/privatsphaere" rel="noopener" target="_blank">Datenschutzerklärung von TERMINO</a>. Bitte buche mit derselben E-Mail-Adresse wie bei deiner Anfrage.</p>
+        <h2 id="termine-titel">Terminabstimmung</h2>
+        <div id="termine"><p>Wenn wir nach deiner unverbindlichen Anfrage einen Termin vereinbart haben, kann ich dir bei Bedarf einen persönlichen TERMINO-Link zur Abstimmung schicken. Bitte buche nicht über einen öffentlich zugänglichen Link.</p></div>
+        <p class="muted">TERMINO (termino.gv.at) ist eine Terminplattform des Bundesministeriums für Finanzen. Falls wir TERMINO zur Abstimmung verwenden, gelten dort die <a class="ext" href="https://www.termino.gv.at/meet/de/privatsphaere" rel="noopener" target="_blank">Datenschutzerklärung und Nutzungsbedingungen von TERMINO</a>.</p>
       </div>
     </div>
   </section>
@@ -136,21 +136,8 @@
   var $ = function (id) { return document.getElementById(id); };
   var journeys = [], site = {};
 
-  function heute() {
-    var d = new Date();
-    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
-  }
-
   function termine() {
-    var t = site.termino || {};
-    var aktiv = t.url && (!t.bis || t.bis >= heute());
-    if (aktiv) {
-      var zeit = (t.ab && t.bis) ? CWT.formatDate(t.ab) + " bis " + CWT.formatDate(t.bis) : "";
-      $("termine").innerHTML = (zeit ? "<p>Freigegeben: <strong>" + esc(zeit) + "</strong></p>" : "") +
-        '<p><a class="btn" href="' + esc(t.url) + '" rel="noopener" target="_blank">Termin auf TERMINO wählen ↗</a></p>';
-    } else {
-      $("termine").innerHTML = "<p>Gerade sind keine Termine freigegeben. Die nächsten gebe ich am Sonntag frei. Du kannst mir unten einen Vorschlag schicken.</p>";
-    }
+    $("termine").innerHTML = "<p>Wenn wir nach deiner unverbindlichen Anfrage einen Termin vereinbart haben, kann ich dir bei Bedarf einen persönlichen TERMINO-Link zur Abstimmung schicken. Bitte buche nicht über einen öffentlich zugänglichen Link.</p>";
   }
 
   function gewaehlt() {
@@ -189,7 +176,7 @@
     var email = site.terminEmail || (site.kontakt && site.kontakt.email);
     if (!email) { $("vorschlag-status").textContent = "Die Kontaktadresse fehlt noch. Bitte später erneut versuchen."; return; }
     var titel = j ? j.titel : "Journey";
-    var lines = ["Hallo Claudiu,", "", "ich habe die Journey „" + titel + "“ gebucht und schlage einen Termin vor.", ""];
+    var lines = ["Hallo Claudiu,", "", "ich möchte einen Termin zu meiner Journey „" + titel + "“ abstimmen.", ""];
     lines.push("Wunschtermine:", $("wunsch").value.trim() || "–", "");
     lines.push("Personen: " + ($("personen").value || "1"), "");
     if ($("vorhaben").value.trim()) lines.push("Worum es geht:", $("vorhaben").value.trim(), "");

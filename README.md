@@ -59,17 +59,9 @@ Beim Prüfen eines bestehenden Eintrags `erfasst` aktualisieren und oben `stand`
 - `ablauf`: Liste der Schritte „So läuft es ab“ oberhalb der Journeys; Text vor dem ersten „: “ wird fett.
 - `preishinweis`, `buchung`, `ermaessigung`: Hinweise oberhalb der Liste.
 
-### Termine freigeben (`data/site.json`, Seite `termin.html`)
+### Termine abstimmen (`data/site.json`, Seite `termin.html`)
 
-Nach dem Kauf führt Gumroad auf `termin.html?journey=<id>`. Die Seite zeigt den aktuellen TERMINO-Link und ein Formular für einen eigenen Terminvorschlag (öffnet eine E-Mail an `terminEmail`).
-
-Jeden Sonntag auf termino.gv.at eine neue Buchungsliste für die übernächste Woche anlegen und hier eintragen:
-
-```json
-"termino": { "url": "https://www.termino.gv.at/meet/…", "ab": "2027-01-04", "bis": "2027-01-10" }
-```
-
-Ist `url` leer oder `bis` vorbei, zeigt die Seite „Die nächsten Termine gebe ich am Sonntag frei“. Eine neue Liste statt einer erweiterten, weil TERMINO rät, Buchungslisten mit Buchungen nicht nachträglich zu bearbeiten.
+Journeys werden unverbindlich angefragt; Termin und Leistung werden im individuellen Angebot vereinbart. Es gibt keine öffentliche TERMINO-Direktbuchung und keinen öffentlich auslesbaren Terminlink. Nur nach einer Anfrage und vorherigen persönlichen Vereinbarung kann ein persönlicher TERMINO-Link direkt an die betreffende Person geschickt werden. Daher bleibt `data/site.json` ohne öffentlichen Buchungslink (`termino.url` ist leer). Die Seite `termin.html?journey=<id>` zeigt den Abstimmungshinweis und ermöglicht einen eigenen Terminvorschlag per E-Mail; sie zeigt keine freien Slots und keinen TERMINO-Link.
 - `stationen[].werkzeuge`: IDs aus `werkzeuge` oder `eigene` (`steckbrief`, `logbuch`, `ki-auftrag`).
 
 ### Kontakt eintragen (`data/site.json`)
