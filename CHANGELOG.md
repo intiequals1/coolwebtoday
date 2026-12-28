@@ -1,5 +1,10 @@
 # Änderungsprotokoll
 
+## 2026-12-28 – Rechnungszeitpunkt für Journeys (KI-unterstützt, ChatGPT)
+
+- `data/journeys.json`, `agb.html` § 4: Laut Entscheidung des Betreibers erfolgt die Rechnung für Journeys nach Abschluss der vereinbarten Gespräche. Der vereinbarte Gesamtpreis und die Zahlungsfrist von 14 Tagen ab Rechnungsdatum bleiben bestehen; die bisherige Regel für andere Leistungen bleibt unverändert.
+- Keine Änderung an Terminabstimmung, Direktkauf, Altverträgen, Absage- oder Widerrufsregeln. Entwurf zur Prüfung; keine Rechtsfreigabe.
+
 ## 2026-12-28 – Angaben an die persönliche Terminabstimmung angeglichen (KI-unterstützt, Claude)
 
 - `termin.html`: „Gebuchte Journey“ und „Kein Termin passt?“ ersetzt, weil es keine öffentlichen Termine zur Auswahl gibt. Der Hinweis zu TERMINO steht nur noch einmal in der Datei.
