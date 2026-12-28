@@ -56,7 +56,7 @@
     <div class="wrap">
       <div class="prose">
         <h2 id="termine-titel">Terminabstimmung</h2>
-        <div id="termine"><p>Wenn wir nach deiner unverbindlichen Anfrage einen Termin vereinbart haben, kann ich dir bei Bedarf einen persönlichen TERMINO-Link zur Abstimmung schicken. Bitte buche nicht über einen öffentlich zugänglichen Link.</p></div>
+        <p>Wenn wir nach deiner unverbindlichen Anfrage einen Termin vereinbart haben, kann ich dir bei Bedarf einen persönlichen TERMINO-Link zur Abstimmung schicken. Bitte buche nicht über einen öffentlich zugänglichen Link.</p>
         <p class="muted">TERMINO (termino.gv.at) ist eine Terminplattform des Bundesministeriums für Finanzen. Falls wir TERMINO zur Abstimmung verwenden, gelten dort die <a class="ext" href="https://www.termino.gv.at/meet/de/privatsphaere" rel="noopener" target="_blank">Datenschutzerklärung und Nutzungsbedingungen von TERMINO</a>.</p>
       </div>
     </div>
@@ -67,7 +67,7 @@
       <div class="prose">
         <h2 id="journey-titel">Deine Journey</h2>
         <div class="field">
-          <label for="journey-wahl">Gebuchte Journey</label>
+          <label for="journey-wahl">Um welche Journey geht es?</label>
           <select id="journey-wahl"></select>
         </div>
         <div id="journey-info"></div>
@@ -78,7 +78,7 @@
   <section class="section" aria-labelledby="vorschlag-titel">
     <div class="wrap">
       <div class="prose">
-        <h2 id="vorschlag-titel">Kein Termin passt? Schick mir einen Vorschlag</h2>
+        <h2 id="vorschlag-titel">Termin vorschlagen</h2>
         <p>Dein E-Mail-Programm öffnet sich mit einem Entwurf. Du entscheidest, welche Angaben du sendest. Diese Seite selbst sendet nichts.</p>
         <form id="vorschlag" novalidate>
           <div class="field">
@@ -135,10 +135,6 @@
   var esc = CWT.esc;
   var $ = function (id) { return document.getElementById(id); };
   var journeys = [], site = {};
-
-  function termine() {
-    $("termine").innerHTML = "<p>Wenn wir nach deiner unverbindlichen Anfrage einen Termin vereinbart haben, kann ich dir bei Bedarf einen persönlichen TERMINO-Link zur Abstimmung schicken. Bitte buche nicht über einen öffentlich zugänglichen Link.</p>";
-  }
 
   function gewaehlt() {
     var id = $("journey-wahl").value;
@@ -200,9 +196,9 @@
     }).join("");
     $("journey-wahl").addEventListener("change", info);
     $("steckbrief-feld").hidden = !steckbrief();
-    termine(); info();
+    info();
   }).catch(function () {
-    $("termine").innerHTML = "<p>Die Termine konnten nicht geladen werden. Bitte die Seite neu laden.</p>";
+    $("journey-info").innerHTML = "<p>Die Journeys konnten nicht geladen werden. Bitte die Seite neu laden.</p>";
   });
 })();
 </script>
