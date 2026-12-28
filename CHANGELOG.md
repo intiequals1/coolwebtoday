@@ -16,6 +16,11 @@
 - Warum: Betreiberangabe zur Buchungsweise und Wunsch nach einer vorsichtigeren Stornoregel. Keine Aussage über die Gesetzeskonformität der vollständigen AGB oder die Ansprüche im Einzelfall.
 - `robots.txt` war bereits vorhanden und enthielt `User-agent: *`, `Allow: /` und die Sitemap-Angabe; sie blieb unverändert.
 
+## 2026-12-27 – Terminvorschläge an die einheitliche Kontaktadresse (KI-unterstützt, Claude)
+
+- `data/site.json`: `terminEmail` ist jetzt claudiu@dangulea.at, wie `kontakt.email`.
+- Warum: Auf der Website soll es nur eine Kontaktadresse geben.
+
 ## 2026-12-26 – Datenschutz: Protokolle zu Beratungsgesprächen (KI-unterstützt, Claude)
 
 - `datenschutz.html`: Absatz zu Zweck, Inhalt, Rechtsgrundlage und Aufbewahrung der Gesprächsprotokolle; Stand 26. Dezember 2026.
