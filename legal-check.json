@@ -1,0 +1,16 @@
+{
+  "_zweck": "Konfiguration der Rechts- und Mindestangaben-Prüfung (scripts/legal-check/check_site.py). Die KI-Offenlegung dieser Website steht im Impressum.",
+  "contactEmail": "claudiu@dangulea.at",
+  "imprintPage": "impressum.html",
+  "privacyPage": "datenschutz.html",
+  "aiDisclosure": "impressum.html",
+  "imprintMustMention": [
+    ["Medieninhaber", "Offenlegung nach § 25 Mediengesetz"],
+    ["E-Commerce-Gesetz", "ECG"],
+    ["Unternehmensgegenstand"],
+    ["Wien", "Österreich"],
+    ["KI-Unterstützung"]
+  ],
+  "allowedExternalResourceHosts": [],
+  "ignorePaths": ["scripts/", ".github/"]
+}
