@@ -1,5 +1,14 @@
 # Änderungsprotokoll
 
+## 2026-12-28 – Angaben an die persönliche Terminabstimmung angeglichen (KI-unterstützt, Claude)
+
+- `termin.html`: „Gebuchte Journey“ und „Kein Termin passt?“ ersetzt, weil es keine öffentlichen Termine zur Auswahl gibt. Der Hinweis zu TERMINO steht nur noch einmal in der Datei.
+- `datenschutz.html`: Der Absatz zu TERMINO nennt den Link als Teil der persönlichen Abstimmung, wie AGB Punkt 2. Stand 28. Dezember 2026.
+- `impressum.html`: Telefonnummer ergänzt.
+- `index.html`, `journeys.html`, `werkstatt.html`, `data/site.json`: Ersatztext „Die Kontaktadresse wird in Kürze ergänzt“ verweist jetzt auf das Impressum. Er erscheint nur, wenn die Kontaktdaten nicht geladen werden. Startseite: „anfragen“ statt „buchen“.
+- `README.md`, `sitemap.xml`: Beschreibung und Datum nachgezogen.
+- Warum: Nach der Umstellung auf persönliche Terminabstimmung passten einzelne Texte nicht mehr zum Ablauf. Für Verträge im Fernabsatz ist auch eine Telefonnummer anzugeben (§ 4 Abs. 1 Z 2 FAGG).
+
 ## 2026-12-28 – Terminabstimmung und vorsichtige Absageregel
 
 - `agb.html`, Punkte 2 und 5: TERMINO wird nicht als öffentliche Direktbuchung angeboten; Nutzung zur Terminabstimmung erst nach unverbindlicher Anfrage und vorheriger persönlicher Vereinbarung. Die 50%-Pauschale bei später Absage und volle Gebühr bei Nichterscheinen durch eine individuelle Abstimmung ohne pauschale Stornogebühr ersetzt; zwingende gesetzliche Rechte bleiben unberührt. Stand der AGB auf 28. Dezember 2026 aktualisiert.

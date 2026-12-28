@@ -52,7 +52,7 @@ Beim Prüfen eines bestehenden Eintrags `erfasst` aktualisieren und oben `stand`
 
 ### Journey ergänzen oder ändern (`data/journeys.json`)
 
-- `status`: `"entwurf"` zeigt „In Vorbereitung“, `"anfrage"` zeigt „Termin nach Vereinbarung“, `"kaufbar"` zeigt „Direkt buchbar“; jeder andere Wert blendet das Schild aus.
+- `status`: wird derzeit nicht ausgewertet. Alle Journeys tragen das Schild „Unverbindliche Anfrage“.
 - `gumroad`: Historische Produktseite im externen Shop (aladen.at). Die Journey-Karten bieten derzeit ausschließlich „Kauf anfragen“ per `mailto:` an. Empfänger aus `data/site.json` (`kontakt.email`); Betreff und Inhalt aus den Journey-Daten. Der Nutzer sendet den Entwurf selbst. Keine automatische Übermittlung, keine Bestellung durch Klick. Eine spätere Checkout-Freigabe erfordert eine gesonderte Änderung nach dokumentierter Prüfung.
 - `preis`: `null` zeigt „Preis folgt“, sonst den Text, z. B. `"105 € Mindestpreis pro Person"`. Die Preise gleichen denen auf digitalpath.at und aladen.at (Gumroad); bei Änderungen alle drei Orte anpassen.
 - `hinweis` (optional): `text`, dazu optional `url` und `linktext`; erscheint als Zusatzzeile unter „Dauer und Format“.
@@ -66,7 +66,7 @@ Journeys werden unverbindlich angefragt; Termin und Leistung werden im individue
 
 ### Kontakt eintragen (`data/site.json`)
 
-`kontakt.email` setzen. Danach erscheint die Adresse auf allen Seiten, und „Interesse melden“ öffnet eine E-Mail.
+`kontakt.email` setzen. Danach erscheint die Adresse auf allen Seiten, und „Kauf anfragen“ öffnet eine E-Mail. Ohne JavaScript verweisen die Seiten auf das Impressum.
 
 ## Lokal ansehen
 
