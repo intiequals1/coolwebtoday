@@ -1,5 +1,12 @@
 # Änderungsprotokoll
 
+## 2026-12-28 – Terminabstimmung und vorsichtige Absageregel
+
+- `agb.html`, Punkte 2 und 5: TERMINO wird nicht als öffentliche Direktbuchung angeboten; Nutzung zur Terminabstimmung erst nach unverbindlicher Anfrage und vorheriger persönlicher Vereinbarung. Die 50%-Pauschale bei später Absage und volle Gebühr bei Nichterscheinen durch eine individuelle Abstimmung ohne pauschale Stornogebühr ersetzt; zwingende gesetzliche Rechte bleiben unberührt. Stand der AGB auf 28. Dezember 2026 aktualisiert.
+- `termin.html`, `journeys.html`, `data/journeys.json`, `data/site.json`, `README.md`: öffentliche Direktbuchungsroute entfernt, Link aus dem öffentlichen Konfigurationsdatensatz gelöscht und Buchungstext auf individuelle Abstimmung nach Anfrage umgestellt. Ein persönlicher TERMINO-Link kann nur anschließend direkt abgestimmt werden.
+- Warum: Betreiberangabe zur Buchungsweise und Wunsch nach einer vorsichtigeren Stornoregel. Keine Aussage über die Gesetzeskonformität der vollständigen AGB oder die Ansprüche im Einzelfall.
+- `robots.txt` war bereits vorhanden und enthielt `User-agent: *`, `Allow: /` und die Sitemap-Angabe; sie blieb unverändert.
+
 ## 2026-12-26 – Datenschutz: Protokolle zu Beratungsgesprächen (KI-unterstützt, Claude)
 
 - `datenschutz.html`: Absatz zu Zweck, Inhalt, Rechtsgrundlage und Aufbewahrung der Gesprächsprotokolle; Stand 26. Dezember 2026.
