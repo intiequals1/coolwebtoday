@@ -1,5 +1,10 @@
 # Änderungsprotokoll
 
+## 2026-12-29 – E-Mail-Anbieter in der Datenschutzerklärung (KI-unterstützt, Claude)
+
+- `datenschutz.html`: mailbox.org als Anbieter des E-Mail-Postfachs genannt, Stand 29. Dezember 2026.
+- Warum: Die Datenschutz-Grundverordnung verlangt, die Empfänger personenbezogener Daten zu nennen (Art. 13 Abs. 1 lit. e).
+
 ## 2026-12-28 – Rechnungszeitpunkt für Journeys (KI-unterstützt, ChatGPT)
 
 - `data/journeys.json`, `agb.html` § 4: Laut Entscheidung des Betreibers erfolgt die Rechnung für Journeys nach Abschluss der vereinbarten Gespräche. Der vereinbarte Gesamtpreis und die Zahlungsfrist von 14 Tagen ab Rechnungsdatum bleiben bestehen; die bisherige Regel für andere Leistungen bleibt unverändert.
