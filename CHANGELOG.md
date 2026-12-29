@@ -1,5 +1,13 @@
 # Änderungsprotokoll
 
+## 2026-12-29 – Seite „Recht, verständlich erklärt“ und Leistungspunkte (KI-unterstützt, Claude)
+
+- `recht.html` (neu), `assets/site.css`: erklärt Ablauf, Rücktritt und AGB mit Diagrammen, Textfassung und Tabelle. Im Fuß der Seiten und in `journeys.html` verlinkt.
+- `agb.html` Punkt 3: Der Umfang einer Journey ergibt sich aus den Leistungspunkten im angenommenen Angebot. Bei jedem Punkt steht, wann er erledigt ist. Stand 29. Dezember 2026.
+- `data/journeys.json`, `journeys.html`, `index.html`: Grundsatz und Schritt „Angebot“ passen zu den Leistungspunkten.
+- Unverändert: persönliche Terminabstimmung, Absage ohne pauschale Gebühr (AGB Punkte 2 und 5) und Rechnung nach Abschluss der vereinbarten Gespräche (AGB Punkt 4). Die neue Seite gibt diese Regeln wieder.
+- Warum: Der frühere Entwurf dieser Seite beschrieb noch die freie Terminwahl. Entwurf zur Prüfung, keine Rechtsberatung.
+
 ## 2026-12-29 – E-Mail-Anbieter in der Datenschutzerklärung (KI-unterstützt, Claude)
 
 - `datenschutz.html`: mailbox.org als Anbieter des E-Mail-Postfachs genannt, Stand 29. Dezember 2026.
