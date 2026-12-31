@@ -1,5 +1,12 @@
 # Änderungsprotokoll
 
+## 2026-12-31 – Kürzerer Seitenfuß (KI-unterstützt, Claude)
+
+- **Prompt:**
+  > bei dieser seite -  fehlt das menü. Weiters ist der foot aller seiten überladen. https://ai.dangulea.at/ und obsidian.dangulea.at sind nicht gut eingebaut und nicht überall verlinkt, wo sie es sein sollten und die menüs fehlen.
+- Alle Seiten außer `404.html`, `assets/site.css`: Der Seitenfuß enthält nur noch Betreiber, Impressum, Datenschutz, AGB, Widerrufsrecht, KI-Hinweis, die beiden anderen Websites und Ko-fi. Entfernt sind der Satz zu den „Drei Orten“, der Hinweis zu Cookies (steht in der Datenschutzerklärung) und das Standdatum.
+- Warum: Der Seitenfuß war überladen.
+
 ## 2026-12-30 – Verweis auf das Governed Coding Playbook (KI-unterstützt, Claude)
 
 - **Prompt:**
@@ -9,7 +16,7 @@
 
 ## 2026-12-29 – Seite „Recht, verständlich erklärt“ und Leistungspunkte (KI-unterstützt, Claude)
 
-- `recht.html` (neu), `assets/site.css`: erklärt Ablauf, Rücktritt und AGB mit Diagrammen, Textfassung und Tabelle. Im Fuß der Seiten und in `journeys.html` verlinkt.
+- `recht.html` (neu), `assets/site.css`: erklärt Ablauf, Rücktritt und AGB mit Diagrammen, Textfassung und Tabelle. Verlinkt in `agb.html` und `journeys.html`, nicht im kurzen Seitenfuß.
 - `agb.html` Punkt 3: Der Umfang einer Journey ergibt sich aus den Leistungspunkten im angenommenen Angebot. Bei jedem Punkt steht, wann er erledigt ist. Stand 29. Dezember 2026.
 - `data/journeys.json`, `journeys.html`, `index.html`: Grundsatz und Schritt „Angebot“ passen zu den Leistungspunkten.
 - Unverändert: persönliche Terminabstimmung, Absage ohne pauschale Gebühr (AGB Punkte 2 und 5) und Rechnung nach Abschluss der vereinbarten Gespräche (AGB Punkt 4). Die neue Seite gibt diese Regeln wieder.
