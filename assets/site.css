@@ -359,7 +359,8 @@ a.tag:hover, a.tag:focus-visible { --tilt: 0deg; }
 @media (min-width: 760px) { .site-foot .wrap { grid-template-columns: 1.4fr 1fr; } }
 .foot-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; list-style: none; margin: 0; padding: 0; }
 .foot-links a { color: var(--ink); }
-.site-foot small { color: var(--ink-soft); font-size: var(--step--1); line-height: 1.5; display: block; }
+.site-foot p { margin: 0; }
+.site-foot small { grid-column: 1 / -1; color: var(--ink-soft); font-size: var(--step--1); line-height: 1.5; display: block; }
 .contact-line { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
 .contact-line code { font-family: var(--mono); user-select: all; }
 
@@ -384,9 +385,6 @@ a.tag:hover, a.tag:focus-visible { --tilt: 0deg; }
 .step-mode { border: 0; margin: 0; padding: 0; min-width: 0; }
 .step-tools { gap: 0.4rem; }
 
-.orte { margin: 0.6rem 0; font-size: var(--step--1); }
-.orte span { font-family: var(--mono); font-size: 0.75rem; color: var(--ink-soft); }
-.unterstuetzen { margin: 0 0 0.6rem; font-size: var(--step--1); color: var(--ink-soft); }
 .tags li:nth-child(5) .tag { --tilt: -1.6deg; }
 
 /* Datenschutzhinweis (assets/site.js): Information ohne Einwilligungsabfrage */
