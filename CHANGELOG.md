@@ -14,6 +14,19 @@
 - `werkstatt.html`: Abschnitt zum Governed Coding Playbook mit Link auf die vollständige Fassung.
 - Warum: Der vollständige Text steht nur auf dangulea.at, damit es eine maßgebliche Fassung gibt. KI-Einsatz, Lizenz und offener Prüfstand sind im Eintrag genannt.
 
+## 2026-12-29 – Seite „Recht, verständlich erklärt“ und Leistungspunkte (KI-unterstützt, Claude)
+
+- `recht.html` (neu), `assets/site.css`: erklärt Ablauf, Rücktritt und AGB mit Diagrammen, Textfassung und Tabelle. Verlinkt in `agb.html` und `journeys.html`, nicht im kurzen Seitenfuß.
+- `agb.html` Punkt 3: Der Umfang einer Journey ergibt sich aus den Leistungspunkten im angenommenen Angebot. Bei jedem Punkt steht, wann er erledigt ist. Stand 29. Dezember 2026.
+- `data/journeys.json`, `journeys.html`, `index.html`: Grundsatz und Schritt „Angebot“ passen zu den Leistungspunkten.
+- Unverändert: persönliche Terminabstimmung, Absage ohne pauschale Gebühr (AGB Punkte 2 und 5) und Rechnung nach Abschluss der vereinbarten Gespräche (AGB Punkt 4). Die neue Seite gibt diese Regeln wieder.
+- Warum: Der frühere Entwurf dieser Seite beschrieb noch die freie Terminwahl. Entwurf zur Prüfung, keine Rechtsberatung.
+
+## 2026-12-29 – E-Mail-Anbieter in der Datenschutzerklärung (KI-unterstützt, Claude)
+
+- `datenschutz.html`: mailbox.org als Anbieter des E-Mail-Postfachs genannt, Stand 29. Dezember 2026.
+- Warum: Die Datenschutz-Grundverordnung verlangt, die Empfänger personenbezogener Daten zu nennen (Art. 13 Abs. 1 lit. e).
+
 ## 2026-12-28 – Rechnungszeitpunkt für Journeys (KI-unterstützt, ChatGPT)
 
 - `data/journeys.json`, `agb.html` § 4: Laut Entscheidung des Betreibers erfolgt die Rechnung für Journeys nach Abschluss der vereinbarten Gespräche. Der vereinbarte Gesamtpreis und die Zahlungsfrist von 14 Tagen ab Rechnungsdatum bleiben bestehen; die bisherige Regel für andere Leistungen bleibt unverändert.

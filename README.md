@@ -15,6 +15,7 @@ werkzeuge/              Eigene Werkzeuge, laufen nur im Browser (localStorage)
 impressum.html          Impressum (§ 5 ECG, § 25 MedienG)
 datenschutz.html        Datenschutzerklärung
 agb.html                AGB für Journeys
+recht.html              Erklärt AGB und Ablauf mit Diagrammen; bei Änderungen an agb.html mitziehen
 widerruf.html           Widerrufsbelehrung mit Muster-Widerrufsformular (FAGG)
 data/site.json          Kontakt-E-Mail und Stand der Seite
 data/werkzeuge.json     Werkzeugkatalog
