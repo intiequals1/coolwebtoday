@@ -1,5 +1,14 @@
 # Änderungsprotokoll
 
+## 2027-01-02 – Früher Beginn in den AGB, Google Kalender in der Datenschutzerklärung (KI-unterstützt, Claude)
+
+- **Prompt:**
+  > AGB Punkt 7: Regel für einen Termin innerhalb der 14-tägigen Rücktrittsfrist (FAGG) aufnehmen
+  > Datenschutzerklärung coolwebtoday.org: Google (Kalender) als Empfänger aufnehmen
+- `agb.html` Punkt 7: Ein Termin innerhalb der Rücktrittsfrist findet nur statt, wenn die Person das vorher ausdrücklich verlangt und die Folge für ihr Rücktrittsrecht bestätigt. Stand 2. Jänner 2027.
+- `datenschutz.html`: Google als Empfänger der Termindaten genannt, mit Rechtsgrundlage und Hinweis zur Übermittlung in die USA. Stand 2. Jänner 2027.
+- Warum: Die Widerrufsbelehrung setzte diese Erklärungen schon voraus, die AGB nannten sie nicht (§§ 10, 16 und 18 FAGG). Empfänger personenbezogener Daten sind anzugeben (Art. 13 Abs. 1 lit. e DSGVO). Entwurf zur Prüfung, keine Rechtsberatung.
+
 ## 2026-12-31 – Kürzerer Seitenfuß (KI-unterstützt, Claude)
 
 - **Prompt:**
